@@ -17,3 +17,7 @@ Fig:1
 Fig:2
 
 ***
+### CURE FOR THIS PROBLEM
+There are many large-scale industrial machines for the purpose of making paper bags, ranging from fully automatic to manual machines.PAPER Bags cannot replace the plastics everywhere but it can be used in a day to day life, say for grocery,medicines,food delivery etc.
+Now if we go in detail of Paper Bag making......
+### Process steps [1] 
