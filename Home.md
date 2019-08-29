@@ -2,6 +2,7 @@
 ## PAPER BAG MAKING MACHINE
 ### INTRODUCTION
 Nowadays paper bags can be seen everywhere being used for packaging or to carry stuff. They are preferred over plastic bags for many reasons. Major being the pollution and recycling factor. This is one of a major issues in India.Plastic bags are not good for environment especially when they cannot be recycled. In India there is no "Grading"(quality) being done for plastics. Many countries like USA,UK,GERMANY,UAE etc have decided a range of plastic that could be used.And the plastics below these levels are all banned. Which indeed is not followed by India yet.Even this method hasn't helped these countries to solve the problem of pollution.
+### ADVERSE EFFECTS DUE TO PLASTICS
 Recycling plastic is to saving the Earth what hammering a nail is to halting a falling skyscraper.The real problem is that single-use plastic—the very idea of producing plastic items like grocery bags, which we use for an average of 12 minutes but can persist in the environment for half a millennium—is an incredibly reckless abuse of technology.
 Here are some statistics showing adverse effect due to plastics.....
  ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/plastic-pollution-presentation-by-ankitmishra-16-638.jpg?raw=true)  
