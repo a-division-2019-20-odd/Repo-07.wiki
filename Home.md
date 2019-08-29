@@ -37,17 +37,17 @@ Now if we go in detail of Paper Bag making
 ### Principle
 The paper is fed into machine with the help of rollers which folds the paper and glues the side resulting in cylindrical shape. In the next step, one side of this cylindrical paper is closed and handle holes punched on the upper end.
 ### Working of a paper bag machine...
-Step 1: Roll Paper Feeding and Folding
+Step 1 : Roll Paper Feeding and Folding
 At the initial stage of manufacturing process, the paper roll is unwound and feed into the machine using some sort of feeder or rollers.
-Step 2: Paper Bag Forming
+Step 2 : Paper Bag Forming
 This is the main part of the process where the paper fed is converted into cylindrical tube by sealing both the ends.
-Step 3: Cutting
+Step 3 : Cutting
 After the sealing process is completed, work of the next unit is to cut the tube-like paper into desired length
-Step 4: Gluing
+Step 4 : Gluing
 After step 3, we have paper tubes of required length. Then we seal the bottom end of the bag.
-Step 5: End Folding
+Step 5 : End Folding
 The glued bottom end section is now folded to make it stick properly.
-Step 6: Finishing
+Step 6 : Finishing
 After all the process done, the bags are stacked and ready to be used
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/yo%20yo.jpg?raw=true)
