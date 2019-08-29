@@ -11,3 +11,9 @@ Here are some statistics showing adverse effect due to plastics.....
 Fig:1
 
 ***
+https://github.com/a-division-2019-20-odd/Repo-07/blob/master/plastic-pollution_0.png?raw=true
+
+***
+Fig:2
+
+***
