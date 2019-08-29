@@ -20,7 +20,14 @@ Fig:2 Destruction caused by overproduction of plastic
 ### Solution
 There are many large-scale industrial machines for the purpose of making paper bags, ranging from fully automatic to manual machines.PAPER Bags cannot replace the plastics everywhere but it can be used in a day to day life, say for grocery,medicines,food delivery etc.
 Now if we go in detail of Paper Bag making
-https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Paper-Bag-Manufacturing..jpg?raw=true
+
+***
+
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Paper-Bag-Manufacturing..jpg?raw=true)
+
+***
+
+
 ### Process steps 
 1. Cutting
 2. Pressing
