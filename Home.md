@@ -8,18 +8,18 @@ Here are some statistics showing adverse effect due to plastics.....
  ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/plastic-pollution-presentation-by-ankitmishra-16-638.jpg?raw=true)  
 
 ***
-Fig:1
+Fig:1 Usage of plastic in different field
 
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/plastic-pollution_0.png?raw=true)
 
 ***
-Fig:2
+Fig:2 Destruction caused by overproduction of plastic
 
 ***
-### CURE FOR THIS PROBLEM
+### Solution
 There are many large-scale industrial machines for the purpose of making paper bags, ranging from fully automatic to manual machines.PAPER Bags cannot replace the plastics everywhere but it can be used in a day to day life, say for grocery,medicines,food delivery etc.
-Now if we go in detail of Paper Bag making......
+Now if we go in detail of Paper Bag making
 ### Process steps 
 1. Cutting
 2. Pressing
