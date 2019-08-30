@@ -21,6 +21,11 @@ Fig:2 Destruction caused by overproduction of plastic
 Plastics cannot be stopped being used till we invent or rediscover some eco-friendly material .But then we can reduce the use of plastics where we can.We should prefer over paper bags for grocery,medicines,food and beverages etc. then plastics.
 
 ***
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Pie-chart.jpg?raw=true)
+
+Fig:3 Pie chat showing usage of different types of plastics
+
+***
 
 
 There are many large-scale industrial machines for the purpose of making paper bags, ranging from fully automatic to manual machines.
@@ -49,7 +54,7 @@ Now if we go in detail of Paper Bag making
 6. Handle unit
 ### Principle
 The paper is fed into machine with the help of rollers which folds the paper and glues the side resulting in cylindrical shape. In the next step, one side of this cylindrical paper is closed and handle holes punched on the upper end.
-### Working of a paper bag machine...
+### Working of a paper bag machine
 Step 1 : Roll Paper Feeding and Folding
 At the initial stage of manufacturing process, the paper roll is unwound and feed into the machine using some sort of feeder or rollers.
 Step 2 : Paper Bag Forming
@@ -80,13 +85,13 @@ The main components
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/001.jpg?raw=true)
 
-Fig:3 Basic work flow chart
+Fig:4 Basic work flow chart
 
 
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/002.jpg?raw=true)
 
-Fig:4 IR sensors
+Fig:5 IR sensors
 
 ***
 
@@ -95,7 +100,7 @@ We will have a better understanding from the block diagram.
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/003.jpg?raw=true)
  
-Fig:5 Block diagram of a paper bag making machine
+Fig:6 Block diagram of a paper bag making machine
 
 ***
 ### System units
@@ -107,7 +112,7 @@ To put the glue on desired locations of the page the Glue dispenser is used. The
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/004.png?raw=true)
 
-Fig:6 Paper Feeder and Glue Dispenser
+Fig:7 Paper Feeder and Glue Dispenser
 
 ***
 3)	_**Partial Paper Cutter actuator**_  
@@ -119,7 +124,7 @@ After putting the glue on desired locations and giving fold mark by the paper cu
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/005.jpg?raw=true)
  
-Fig:7 Fold and Paste Unit
+Fig:8 Fold and Paste Unit
 
 ***
 
