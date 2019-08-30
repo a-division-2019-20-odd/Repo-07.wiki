@@ -79,7 +79,15 @@ Fig:3 Basic work flow chart
 
 
 ***
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/002.jpg?raw=true)
 
+Fig:4 IR sensors
+
+***
+
+We will have a better understanding from the block diagram.
+
+***
 
 
 
