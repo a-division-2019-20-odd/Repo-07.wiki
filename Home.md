@@ -127,10 +127,15 @@ After putting the glue on desired locations and giving fold mark by the paper cu
 Fig:8 Fold and Paste Unit
 
 ***
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/yo%20yo.jpg?raw=true)
+
+***
+
+--------------------------------------------------------------------------------------------------------------------------
 
 
 
-##References
+##**_References_**
 [1]. Step Towards Business (January 24,2019). Paper Bag Making Business
 https://www.steptowardbusiness.com/paper-bag-making-business/
 [2]. Design and Fabrication of Paper Bag Making Machine.
