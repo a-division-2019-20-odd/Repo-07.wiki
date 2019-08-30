@@ -100,7 +100,20 @@ The automatic paper feeder is a feature which feeds the paper one page at a time
 To put the glue on desired locations of the page the Glue dispenser is used. The Glue level sensor is used to detect the level of glue.  
 
 ***
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/004.png?raw=true)
 
+Fig:6 Paper Feeder and Glue Dispenser
+
+***
+3)	_**Partial Paper Cutter actuator**_  
+The partial paper cutter actuator is used to give the cuts at specific points of the page coming from the paper feeder so as to ease the folding of the paper. The paper cutter will move up and down during the production of the paper bags. 
+
+4)	_**Fold and Paste unit**_
+After putting the glue on desired locations and giving fold mark by the paper cutter, the system automatically fold and paste the paper to produce the ready paper bags through second roller mechanism. After folding and pasting, the ready bags are automatically collected beneath the system. 
+
+***
+
+ 
 
 
 
