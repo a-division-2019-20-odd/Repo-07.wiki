@@ -112,8 +112,11 @@ The partial paper cutter actuator is used to give the cuts at specific points of
 After putting the glue on desired locations and giving fold mark by the paper cutter, the system automatically fold and paste the paper to produce the ready paper bags through second roller mechanism. After folding and pasting, the ready bags are automatically collected beneath the system. 
 
 ***
-
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/005.jpg?raw=true)
  
+Fig:7 Fold and Paste Unit
+
+***
 
 
 
@@ -128,4 +131,6 @@ https://www.saintytec.com/paper-bag-making-machine/
 [4]1.	https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiB4-PpxafkAhVMsY8KHXAVC8UQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.sailorsforthesea.org%2Fplastic-pollution&psig=AOvVaw1WXK6YQCzhFFtu1e6aO_e0&ust=1567149709879190
 [5]2.	https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjS7PGsxqfkAhVdHo8KHeGhCssQjRx6BAgBEAQ&url=https%3A%2F%2Fourworldindata.org%2Fplastic-pollution&psig=AOvVaw1WXK6YQCzhFFtu1e6aO_e0&ust=1567149709879190
 [6]4.	https://static.vecteezy.com/system/resources/previews/000/593/809/non_2x/vector-ideas-to-reduce-pollution-say-no-to-plastic-bag-that-is-why-the-greenhouse-effect-the-campaign-to-reduce-the-use-of-plastic-bags-to-put.jpg
-	
+[7]International Journal of Advanced Research in Electronics and Communication Engineering (IJARECE)  
+Volume 5, Issue 1, January 2016 
+
