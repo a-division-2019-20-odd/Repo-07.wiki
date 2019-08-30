@@ -58,7 +58,26 @@ The glued bottom end section is now folded to make it stick properly.
 Step 6 : Finishing
 After all the process done, the bags are stacked and ready to be used
 
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/yo%20yo.jpg?raw=true)
+***
+
+### Components of Paper Bag making Machine
+The main components
+1.	Micro-controller
+2.	Limit Switches
+3.	Control Switches
+4.	Infra-Red Sensor
+5.	L298Driver
+6.	Linear Actuators
+7.	DC Motors
+8.	Power Supply
+9.	LCD
+
+***
+
+
+
+
+
 
 ##References
 [1]. Step Towards Business (January 24,2019). Paper Bag Making Business
