@@ -8,7 +8,7 @@ Here are some statistics showing adverse effect due to plastics.
  ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/plastic-pollution-presentation-by-ankitmishra-16-638.jpg?raw=true)  
 
 ***
-Fig:1 Usage of plastic in different field
+Fig:1 Usage of plastic in different fields
 
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/plastic-pollution_0.png?raw=true)
@@ -18,7 +18,12 @@ Fig:2 Destruction caused by overproduction of plastic
 
 ***
 ### Solution
-There are many large-scale industrial machines for the purpose of making paper bags, ranging from fully automatic to manual machines.PAPER Bags cannot replace the plastics everywhere but it can be used in a day to day life, say for grocery,medicines,food delivery etc.
+Plastics cannot be stopped being used till we invent or rediscover some eco-friendly material .But then we can reduce the use of plastics where we can.We should prefer over paper bags for grocery,medicines,food and beverages etc. then plastics.
+
+***
+
+
+There are many large-scale industrial machines for the purpose of making paper bags, ranging from fully automatic to manual machines.
 Now if we go in detail of Paper Bag making
 
 ***
