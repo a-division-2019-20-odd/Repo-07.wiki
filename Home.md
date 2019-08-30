@@ -88,6 +88,19 @@ Fig:4 IR sensors
 We will have a better understanding from the block diagram.
 
 ***
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/003.jpg?raw=true)
+ 
+Fig:5 Block diagram of a paper bag making machine
+
+***
+### System units
+1)	_**Paper feeder**_
+The automatic paper feeder is a feature which feeds the paper one page at a time into the system because it is easy to grab one paper which will automatically feed through the system. Paper feeders are described by speed, in pages per minute and capacity, usually in the range from 10 sheets to 200.  
+2)	_**Glue Dispenser**_
+To put the glue on desired locations of the page the Glue dispenser is used. The Glue level sensor is used to detect the level of glue.  
+
+***
+
 
 
 
