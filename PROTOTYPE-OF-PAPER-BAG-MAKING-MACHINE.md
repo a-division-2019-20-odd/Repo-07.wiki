@@ -8,6 +8,8 @@ KEY FEATURES;
 1. 	By Using solar powered batteries enables the efficient use of machine in rural India where there is scarcity of constant power supply.
 1. 	It has combined both creasing and folding process into a single assembly.
 1. 	Gluing assembly is also part of the same compact unit, which avoids the use of separate machines for different tasks as in the existing machines.
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/001.png?raw=true)
+FIG:1 Carry bag making machine
 
-
+***
 
