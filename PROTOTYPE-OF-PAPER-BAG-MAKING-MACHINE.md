@@ -20,4 +20,8 @@ FIG:2
 
 Paper bag making has 3 major steps namely creasing, gluing and folding. our attempt was not only to mass produce paper bags but also to improve the quality and durability of paper bags. so we tried to use different methods and techniques like using multiple paper layers in a bag to increase strength, replacing glue by stapler or stitch, providing d-shaped handle or extra tag handle, providing additional support for base etc… some of these enhancements have been realized in the present design and other improvements are being incorporated as the design is getting refined continuously. this continuous progress in design features is true with our paper bag making machine also, as with any other product. our present design has combined both creasing and folding process into a single assembly. the machine can be operated with or without electricity. the manual mode [without electricity] would be helpful for the bag makers in rural India, where there is scarcity of constant electric supply. cost of one paper bag making machine is expected to be approximately ₹ 15000. our aim is to start a social enterprise with this innovation to empower the bag makers by enabling mass production of paper carry bags. we aim to replace the plastic carry bags by eco friendly paper carry bags. constant r and d work has to be in progress to improve the paper bag making machine and enable the use of other raw materials like craft paper and bio-degradable plastics.
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/003.png?raw=true)
+FIG:3
+
+***
 
