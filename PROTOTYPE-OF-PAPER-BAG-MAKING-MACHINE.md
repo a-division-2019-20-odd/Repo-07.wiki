@@ -33,3 +33,9 @@ In this 21st century, with increasing population, markets and industries, and la
 
 **II. BLOCK DIAGRAM  **
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/005.png?raw=true)
+
+FIG:4 Block Diagram of the proposed system 
+
+***
+
