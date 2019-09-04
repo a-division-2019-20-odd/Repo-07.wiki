@@ -25,3 +25,11 @@ FIG:3
 
 ***
 
+### PROTOTYPE 3
+In this paper, we have proposed a low-cost, portable paper-bag making machine designed to produce paper-bags and minimize the usage of plastic bags for a clean and safe society. The system being semi-automatic is capable of producing single-size paper-bags from local newspaper.  The project has been implemented by making use of micro-controllers, IR sensors, a robotic arm, a 2wheeled robot and DC motors unlike previous attempts using PLC and servo-motors. The system can be deployed in small-scale industries or homes for producing paper-bags and we believe it can reduce the usage of polythene bags.  
+
+**I. 	INTRODUCTION **
+In this 21st century, with increasing population, markets and industries, and large production, usage of plastic bags has rapidly increased. On the counter side, plastic is nonbiodegradable and is toxic. Further, people dump plastic bags at many places which results in environmental degradation. These bags are sometimes consumed by domestic animals, leading to their death. An alternate solution to this problem is the deployment of paper bags, in place of plastic bags. However, existing paper bag machines are expensive (INR 3, 00,000) and even are the paper used for making the bag. Further the existing machine technology occupies large space, as big as a hall and it is even very difficult to shift it from place to place. So, in this paper, we have come up with a solution: A portable low-cost paper-bag machine that uses news-paper to build paper-bag. The news-paper with a single fold will be fed into the machine via human assistance. The articulated 5 D.O.F robotic arm serving as folding mechanism, in conjunction with 2-wheeled robot serving as gluing mechanism, being controlled by micro-controller and DC motors, creates a paper bag. This paper is structured as follows: Section II describes the block diagram, Section III describes working, and Section IV describes Tools review, Section V describes Results and Conclusion, Section VI future improvements and Section VII lists out references. 
+
+**II. BLOCK DIAGRAM  **
+
