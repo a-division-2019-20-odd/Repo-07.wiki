@@ -1,5 +1,5 @@
 # PROTOTYPES
-### PROTOTYPE 1 (772/DEL/2015)
+## PROTOTYPE 1 (772/DEL/2015)
 KEY FEATURES;
 1. 	Versatile compact and low cost paper carry bag making machine with an aim to mass produce newspaper carry bags throughout India and it is compact and low cost.
 1.	Frugality is the novel aspect of this invention.
@@ -12,7 +12,7 @@ KEY FEATURES;
 
 FIG:1 Carry bag making machine
 ***
-### PROTOTYPE 2
+ ## PROTOTYPE 2
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/002.png?raw=true)
 
 FIG:2 
@@ -25,7 +25,7 @@ FIG:3
 
 ***
 
-### PROTOTYPE 3
+##  PROTOTYPE 3
 In this paper, we have proposed a low-cost, portable paper-bag making machine designed to produce paper-bags and minimize the usage of plastic bags for a clean and safe society. The system being semi-automatic is capable of producing single-size paper-bags from local newspaper.  The project has been implemented by making use of micro-controllers, IR sensors, a robotic arm, a 2wheeled robot and DC motors unlike previous attempts using PLC and servo-motors. The system can be deployed in small-scale industries or homes for producing paper-bags and we believe it can reduce the usage of polythene bags.  
 
 **I. 	INTRODUCTION **
@@ -38,6 +38,9 @@ In this 21st century, with increasing population, markets and industries, and la
 FIG:4 Block Diagram of the proposed system 
 
 ***
-_A brief description of each block: _
+### A brief description of each block:
 **1. News-paper:**
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/006.png?raw=true)
+
+FIG:5 Star of Mysore Newspaper 
 
