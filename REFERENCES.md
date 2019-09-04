@@ -11,4 +11,9 @@ https://www.saintytec.com/paper-bag-making-machine/
 [6]4.	https://static.vecteezy.com/system/resources/previews/000/593/809/non_2x/vector-ideas-to-reduce-pollution-say-no-to-plastic-bag-that-is-why-the-greenhouse-effect-the-campaign-to-reduce-the-use-of-plastic-bags-to-put.jpg
 [7]International Journal of Advanced Research in Electronics and Communication Engineering (IJARECE)  
 Volume 5, Issue 1, January 2016 
+[8] Indian Patent Application No: 
+772/DEL/2015
+[9] http://gyti.techpedia.in/project-detail/sada-paper-bag-making-machine-an-attempt-to-replace-polythene/3564
+[10]IJESC Research Article Volume 7 Issue No.4
+
 
