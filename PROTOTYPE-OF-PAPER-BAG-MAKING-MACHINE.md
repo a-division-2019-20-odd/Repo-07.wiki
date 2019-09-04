@@ -38,4 +38,6 @@ In this 21st century, with increasing population, markets and industries, and la
 FIG:4 Block Diagram of the proposed system 
 
 ***
+_A brief description of each block: _
+**1. News-paper:**
 
