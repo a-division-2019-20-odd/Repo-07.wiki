@@ -54,3 +54,7 @@ Here they are deploying local daily “Star of Mysore” newspaper of 40cmX60cm 
 FIG:6 ATMega-16A Microcontroller 
 
 ***
+For controlling our 2-wheeled robot and gluing, we are deploying AVR ATMega-16A [1] micro-controller. It is a high performance, low-power AVR 8-bit micro-controller. It has 32 programmable I/O lines i.e. 4 I/O ports of 8 pins each, 16K Bytes of In-System Self-Programmable Flash, 1K Byte Internal SRAM, 8-channel 10-bit ADC, 4 PWM channels, a total of 21 interrupts(Internal and external), 2.7-5.5V operating voltages, two 8-bit timers/counters and one 16-bit timer/counter, byte-oriented Two-wire serial interface, programmable serial USART etc. Thus it satisfies all the necessary requirements. 
+
+### **3. 2-wheeled Robot: **
+
