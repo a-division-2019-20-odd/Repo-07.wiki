@@ -151,4 +151,9 @@ The system is a semi-automatic one, requiring one human every time. In existing 
 ### Gluing Mechanism: 
 First of all every newspaper comes with a fold. This system requires a human to fold it properly at the middle, then unfold it and place it on the platform as per the markings drawn on it. The Fevigum bottle is fixed by means of L-clamp and DC motor arrangement, on the 2-wheeled robot. The requirement is to get 2 adjacent edges of newspaper glued in L-shape as indicated by gray regions in fig-12. So, the robot was converted into a line-follower robot, by means of 2 IR sensors at front and 2 IR sensors at back and a path is constructed across the gluing region, for the robot to traverse. 
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/016.jpg?raw=true)
+
+FIG:15 Gluing mechanism Working flow-chart 
+
+***
 
