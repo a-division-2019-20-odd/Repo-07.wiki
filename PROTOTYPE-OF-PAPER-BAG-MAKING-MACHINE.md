@@ -93,4 +93,13 @@ An infrared sensor is an electronic instrument which is used to sense certain ch
 1. 	When no obstacle is there in front of transmitter, receiver will get nothing. Data pin will give 0. 
 1. 	When obstacle is present in front of transmitter, receiver will get IR rays and give data as „1‟. IR Sensor circuit is nothing but a comperator circuit using an Operational Amplifier (Op-Amp). 
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/010.jpg?raw=true)
+
+FIG:10 IR sensor schematic 
+
+***
+
+### 6. L293D motor driver circuit: 
+
+
 
