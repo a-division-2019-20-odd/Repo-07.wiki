@@ -136,4 +136,10 @@ Arduino Uno is a microcontroller board based on the ATmega328P [4]. It has 14 di
 
 ### 9. Indian clone of OWI Robotic arm: 
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/015.jpg?raw=true)
+
+FIG:14 OWI Robotic arm 
+
+***
+Features: 5 DOF as it has 5 motors viz at base, at shoulder joint, at elbow, at wrist 2 motors for gripper open-close, updown. The DC motor used has 360 deg. rotation, is geared, operating voltage: 5V. These motors are controlled (i.e. rotated) accordingly by visualizing the human hand movement required to fold the paper. 
 
