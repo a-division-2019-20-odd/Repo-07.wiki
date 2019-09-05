@@ -70,3 +70,18 @@ This robot is used to carry and apply glue at required places on paper by a line
 1. 	**Castor Wheel**: A castor is an undriven wheel that is designed to be mounted to the bottom of a larger object so as to enable that object to be easily moved. They are usually available in various sizes and commonly made of rubber, aluminum or stainless steel.
 
 ### 4. 	DC geared motors
+
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/008.png?raw=true)
+
+FIG:8 DC geared motor 
+***
+* 	DC Motors convert electrical energy (voltage or power source) to mechanical energy (produce rotational motion). They run on direct current.  
+* 	The Dc motor works on the principle of Lorentz force. 
+* 	Geared DC motors [2] can be defined as an extension of DC motor.
+* 	A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.
+* 	We are going to use motors with speed of 60 RPM (Rotations per Minute).
+
+### 5. 	IR Sensors: 
+
+ 
+
