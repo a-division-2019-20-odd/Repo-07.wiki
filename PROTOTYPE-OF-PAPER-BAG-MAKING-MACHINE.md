@@ -127,4 +127,13 @@ We are deploying “Fevigum” as the adhesive here. Fevigum is a fragrant synth
 
 ### 8.	Arduino Uno: 
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/014.jpg?raw=true)
+
+FIG:13 Arduino Uno board 
+
+***
+Arduino Uno is a microcontroller board based on the ATmega328P [4]. It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It is connected to a computer with a USB cable for programming. Powered with an AC-to-DC adapter or battery. It has all necessary requirements for robotic-arm, to implement folding mechanism. 
+
+### 9. Indian clone of OWI Robotic arm: 
+
 
