@@ -48,3 +48,9 @@ FIG:5 Star of Mysore Newspaper
 Here they are deploying local daily “Star of Mysore” newspaper of 40cmX60cm dimensions to make paper bag.   
 
 ### **2. ATMega-16A micro-controller: **
+
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/007.jpg?raw=true)
+
+FIG:6 ATMega-16A Microcontroller 
+
+***
