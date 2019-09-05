@@ -47,7 +47,7 @@ FIG:5 Star of Mysore Newspaper
 ***
 Here they are deploying local daily “Star of Mysore” newspaper of 40cmX60cm dimensions to make paper bag.   
 
-### **2. ATMega-16A micro-controller: **
+### 2. ATMega-16A micro-controller:
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/007.jpg?raw=true)
 
@@ -56,5 +56,15 @@ FIG:6 ATMega-16A Microcontroller
 ***
 For controlling our 2-wheeled robot and gluing, we are deploying AVR ATMega-16A [1] micro-controller. It is a high performance, low-power AVR 8-bit micro-controller. It has 32 programmable I/O lines i.e. 4 I/O ports of 8 pins each, 16K Bytes of In-System Self-Programmable Flash, 1K Byte Internal SRAM, 8-channel 10-bit ADC, 4 PWM channels, a total of 21 interrupts(Internal and external), 2.7-5.5V operating voltages, two 8-bit timers/counters and one 16-bit timer/counter, byte-oriented Two-wire serial interface, programmable serial USART etc. Thus it satisfies all the necessary requirements. 
 
-### **3. 2-wheeled Robot: **
+### 3. 2-wheeled Robot:
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/007.png?raw=true)
+
+FIG:7 4. wheeled red-chassis robot 
+
+***
+
+This robot is used to carry and apply glue at required places on paper by a line-following mechanism. Some parts of this robot are: 
+1. 	**Chassis:** The base frame of a car, carriage or other wheeled vehicle is generally termed as chassis. Since our robot (Car) is small, we are going to use the red chassis as in pic above. 
+1. 	**Wheels**: Wheels are circular objects that revolve on an axle and are fixed below a vehicle or other object to enable it to move over the ground. We are going to use two wheels for our project and are shown in FIG:7. 
+1. 	**Castor Wheel**: A castor is an undriven wheel that is designed to be mounted to the bottom of a larger object so as to enable that object to be easily moved. They are usually available in various sizes and commonly made of rubber, aluminum or stainless steel.
