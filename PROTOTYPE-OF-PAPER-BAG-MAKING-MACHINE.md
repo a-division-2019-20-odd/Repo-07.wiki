@@ -116,3 +116,15 @@ FIG:12 L293D and motor connections schematic
 
 ***
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/013.jpg?raw=true)
+
+TAB:1 . L293D Truth table 
+
+***
+
+### 7.	Glue: 
+We are deploying “Fevigum” as the adhesive here. Fevigum is a fragrant synthetic clear adhesive used for sticking paper to paper. Available in three fragrances: Strawberry, Orange and Cologne. Features & Benefits: Excellent paper to paper bonding, Easy dispensing Packing. So, it satisfies all our necessary requirements. 
+
+### 8.	Arduino Uno: 
+
+
