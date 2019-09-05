@@ -39,7 +39,7 @@ FIG:4 Block Diagram of the proposed system
 
 ***
 ### A brief description of each block:
-**1. News-paper:**
+### **1. News-paper:**
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/006.png?raw=true)
 
 FIG:5 Star of Mysore Newspaper 
@@ -47,3 +47,4 @@ FIG:5 Star of Mysore Newspaper
 ***
 Here they are deploying local daily “Star of Mysore” newspaper of 40cmX60cm dimensions to make paper bag.   
 
+### **2. ATMega-16A micro-controller: **
