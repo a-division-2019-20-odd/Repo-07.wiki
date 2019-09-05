@@ -83,5 +83,14 @@ FIG:8 DC geared motor
 
 ### 5. 	IR Sensors: 
 
- 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/009.jpg?raw=true) 
+
+FIG:9 Working of IR Sensor 
+
+***
+
+An infrared sensor is an electronic instrument which is used to sense certain characteristics of its surroundings by either emitting and/or detecting infrared radiation. IR Sensor has both transmitter and receiver. When we give power supply to IR sensors, Transmitter starts emitting IR rays continuously. We have two cases now: 
+1. 	When no obstacle is there in front of transmitter, receiver will get nothing. Data pin will give 0. 
+1. 	When obstacle is present in front of transmitter, receiver will get IR rays and give data as „1‟. IR Sensor circuit is nothing but a comperator circuit using an Operational Amplifier (Op-Amp). 
+
 
