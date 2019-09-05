@@ -7,20 +7,19 @@ Recycling plastic is to saving the Earth what hammering a nail is to halting a f
 Here are some statistics showing adverse effect due to plastics.
  ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/plastic-pollution-presentation-by-ankitmishra-16-638.jpg?raw=true)  
 
-***
 Fig:1 Usage of plastic in different fields
 
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/plastic-pollution_0.png?raw=true)
 
-***
+
 Fig:2 Destruction caused by overproduction of plastic
 
 ***
+
 ### Solution
 Plastics cannot be stopped being used till we invent or rediscover some eco-friendly material .But then we can reduce the use of plastics where we can.We should prefer over paper bags for grocery,medicines,food and beverages etc. then plastics.
 
-***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Pie-chart.jpg?raw=true)
 
 Fig:3 Pie chat showing usage of different types of plastics
@@ -31,7 +30,6 @@ Fig:3 Pie chat showing usage of different types of plastics
 There are many large-scale industrial machines for the purpose of making paper bags, ranging from fully automatic to manual machines.
 Now if we go in detail of Paper Bag making
 
-***
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Paper-Bag-Manufacturing..jpg?raw=true)
 
@@ -82,7 +80,6 @@ The main components
 8.	Power Supply
 9.	LCD
 
-***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/001.jpg?raw=true)
 
 Fig:4 Basic work flow chart
@@ -97,7 +94,7 @@ Fig:5 IR sensors
 
 We will have a better understanding from the block diagram.
 
-***
+
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/003.jpg?raw=true)
  
 Fig:6 Block diagram of a paper bag making machine
@@ -109,7 +106,6 @@ The automatic paper feeder is a feature which feeds the paper one page at a time
 2)	_**Glue Dispenser**_
 To put the glue on desired locations of the page the Glue dispenser is used. The Glue level sensor is used to detect the level of glue.  
 
-***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/004.png?raw=true)
 
 Fig:7 Paper Feeder and Glue Dispenser
@@ -121,7 +117,6 @@ The partial paper cutter actuator is used to give the cuts at specific points of
 4)	_**Fold and Paste unit**_
 After putting the glue on desired locations and giving fold mark by the paper cutter, the system automatically fold and paste the paper to produce the ready paper bags through second roller mechanism. After folding and pasting, the ready bags are automatically collected beneath the system. 
 
-***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/005.jpg?raw=true)
  
 Fig:8 Fold and Paste Unit
