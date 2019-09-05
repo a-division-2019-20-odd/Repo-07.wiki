@@ -68,3 +68,5 @@ This robot is used to carry and apply glue at required places on paper by a line
 1. 	**Chassis:** The base frame of a car, carriage or other wheeled vehicle is generally termed as chassis. Since our robot (Car) is small, we are going to use the red chassis as in pic above. 
 1. 	**Wheels**: Wheels are circular objects that revolve on an axle and are fixed below a vehicle or other object to enable it to move over the ground. We are going to use two wheels for our project and are shown in FIG:7. 
 1. 	**Castor Wheel**: A castor is an undriven wheel that is designed to be mounted to the bottom of a larger object so as to enable that object to be easily moved. They are usually available in various sizes and commonly made of rubber, aluminum or stainless steel.
+
+### 4. 	DC geared motors
