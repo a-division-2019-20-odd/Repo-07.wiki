@@ -101,5 +101,13 @@ FIG:10 IR sensor schematic
 
 ### 6. L293D motor driver circuit: 
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/011.png?raw=true)
+
+FIG:11 L293D pin diagram 
+
+***
+
+A motor driver IC is an integrated circuit chip which is usually used to control motors in autonomous robots. Most microcontrollers operate at 5 Volts and require a small amount of current to operate while the motors require a relatively higher voltages (DC Geared motors requires 9 Volts) and current. Thus current cannot be supplied to the motors from the microcontroller. This is the primary need for the motor driver IC. The L293D is a 16 pin IC, with eight pins, on each side, dedicated to the controlling of a motor. There are 2 INPUT pins, 2 OUTPUT pins and 1 ENABLE pin for each motor [3]. 
+
 
 
