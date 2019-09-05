@@ -26,12 +26,12 @@ FIG:3
 ***
 
 ##  PROTOTYPE 3
-In this paper, we have proposed a low-cost, portable paper-bag making machine designed to produce paper-bags and minimize the usage of plastic bags for a clean and safe society. The system being semi-automatic is capable of producing single-size paper-bags from local newspaper.  The project has been implemented by making use of micro-controllers, IR sensors, a robotic arm, a 2wheeled robot and DC motors unlike previous attempts using PLC and servo-motors. The system can be deployed in small-scale industries or homes for producing paper-bags and we believe it can reduce the usage of polythene bags.  
+In this paper, we have proposed a low-cost, portable paper-bag making machine designed to produce paper-bags and minimize the usage of plastic bags for a clean and safe society. The system being semi-automatic is capable of producing single-size paper-bags from local newspaper.  The project has been implemented by making use of micro-controllers, IR sensors, a robotic arm, a 2 wheeled robot and DC motors unlike previous attempts using PLC and servo-motors. The system can be deployed in small-scale industries or homes for producing paper-bags and we believe it can reduce the usage of polythene bags.  
 
-**I. 	INTRODUCTION **
+##  I. 	INTRODUCTION 
 In this 21st century, with increasing population, markets and industries, and large production, usage of plastic bags has rapidly increased. On the counter side, plastic is nonbiodegradable and is toxic. Further, people dump plastic bags at many places which results in environmental degradation. These bags are sometimes consumed by domestic animals, leading to their death. An alternate solution to this problem is the deployment of paper bags, in place of plastic bags. However, existing paper bag machines are expensive (INR 3, 00,000) and even are the paper used for making the bag. Further the existing machine technology occupies large space, as big as a hall and it is even very difficult to shift it from place to place. So, in this paper, we have come up with a solution: A portable low-cost paper-bag machine that uses news-paper to build paper-bag. The news-paper with a single fold will be fed into the machine via human assistance. The articulated 5 D.O.F robotic arm serving as folding mechanism, in conjunction with 2-wheeled robot serving as gluing mechanism, being controlled by micro-controller and DC motors, creates a paper bag. This paper is structured as follows: Section II describes the block diagram, Section III describes working, and Section IV describes Tools review, Section V describes Results and Conclusion, Section VI future improvements and Section VII lists out references. 
 
-**II. BLOCK DIAGRAM  **
+## II. BLOCK DIAGRAM  
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/005.png?raw=true)
 
@@ -142,4 +142,13 @@ FIG:14 OWI Robotic arm
 
 ***
 Features: 5 DOF as it has 5 motors viz at base, at shoulder joint, at elbow, at wrist 2 motors for gripper open-close, updown. The DC motor used has 360 deg. rotation, is geared, operating voltage: 5V. These motors are controlled (i.e. rotated) accordingly by visualizing the human hand movement required to fold the paper. 
+
+
+## III. DEVELOPMENT AND WORKING 
+
+The system is a semi-automatic one, requiring one human every time. In existing paper-bag making systems, all sensors and actuators are fixed and the paper is moved. This increases the machine size to as big as a classroom or a hall of (15 foot) X (20 foot) or even more. In our system, the paper is fixed and the sensors and actuators are moved across the paper. Thus we have reduced the system size to (4 foot) X (5 foot). The system is divided into two mechanisms: Gluing mechanism and folding mechanism. 
+
+### Gluing Mechanism: 
+First of all every newspaper comes with a fold. This system requires a human to fold it properly at the middle, then unfold it and place it on the platform as per the markings drawn on it. The Fevigum bottle is fixed by means of L-clamp and DC motor arrangement, on the 2-wheeled robot. The requirement is to get 2 adjacent edges of newspaper glued in L-shape as indicated by gray regions in fig-12. So, the robot was converted into a line-follower robot, by means of 2 IR sensors at front and 2 IR sensors at back and a path is constructed across the gluing region, for the robot to traverse. 
+
 
