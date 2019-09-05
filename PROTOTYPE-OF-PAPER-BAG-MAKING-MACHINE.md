@@ -44,3 +44,6 @@ FIG:4 Block Diagram of the proposed system
 
 FIG:5 Star of Mysore Newspaper 
 
+***
+Here they are deploying local daily “Star of Mysore” newspaper of 40cmX60cm dimensions to make paper bag.   
+
