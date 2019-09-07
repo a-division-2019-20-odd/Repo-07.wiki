@@ -1,5 +1,11 @@
-1.Designers:\
-2.Clients:\
+|1.Designers: |
+|---|
+|i.  Shreesh|
+|ii. Siddhant|
+|iii. Sathyam|
+|iv.  Akshay|
+
+2.Clients: \
 3.Users:
 
 **Table 1: Questions to the Client and identification of Objectives,Constraints and Functions**
