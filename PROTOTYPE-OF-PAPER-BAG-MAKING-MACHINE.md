@@ -156,4 +156,13 @@ First of all every newspaper comes with a fold. This system requires a human to 
 FIG:15 Gluing mechanism Working flow-chart 
 
 ***
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/017.jpg?raw=true)
 
+FIG:16 Paper gluing region
+
+***
+
+Upon fixing the paper, the human should press reset button provided with robot. The micro-controller ports will be initialized. The glue bottle will be turned down and now the glue starts flowing. The 2 forward IR sensors‟ reading would be analyzed and the robot would be moved forward and the turning will be done accordingly, by controlling wheel motors. Once the robot reaches end of path, the robot stops, the glue bottle will be turned up, and the glue stops flowing. Then the 4 IR transmitters attached at robot front would signal towards the photo diode connected at path end. 4 IR sensors have been connected in order to rectify the line-of-sight problem caused when using 1 IR sensor. This signal received by the photodiode, is a signal for the robotic arm to start folding mechanism. 
+Then, the robot starts back traversal by collecting 2 backward IR sensors‟ signals and controlling the motors accordingly to move the robot to the path beginning. The robot stops. The glue would be applied at desired places. 
+
+ 
