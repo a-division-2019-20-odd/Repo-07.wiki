@@ -165,4 +165,13 @@ FIG:16 Paper gluing region
 Upon fixing the paper, the human should press reset button provided with robot. The micro-controller ports will be initialized. The glue bottle will be turned down and now the glue starts flowing. The 2 forward IR sensors‟ reading would be analyzed and the robot would be moved forward and the turning will be done accordingly, by controlling wheel motors. Once the robot reaches end of path, the robot stops, the glue bottle will be turned up, and the glue stops flowing. Then the 4 IR transmitters attached at robot front would signal towards the photo diode connected at path end. 4 IR sensors have been connected in order to rectify the line-of-sight problem caused when using 1 IR sensor. This signal received by the photodiode, is a signal for the robotic arm to start folding mechanism. 
 Then, the robot starts back traversal by collecting 2 backward IR sensors‟ signals and controlling the motors accordingly to move the robot to the path beginning. The robot stops. The glue would be applied at desired places. 
 
- 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/018.jpg?raw=true)
+
+FIG:17 Folding mechanism Working flow-chart  System-design
+
+***
+To design this mechanism, first a paper bag was made by hand, then for each hand position, the corresponding motor to be moved was obtained. From this the DC motors were controlled using an Arduino Uno board which provides polarity voltage (positive-negative for clockwise and negative-positive for anticlockwise) to rotate motors in clockwise or anti-clockwise direction found from hand. By careful observation of hand movements and noting each position of hand (along with the corresponding movement of joints), we easily got to know the time span and direction of rotation for that particular DC motor. After a lot of trial and errors and testing, a paper folding was made, the corresponding motors movements and time span of rotation, direction are as shown in flowchart. Coming to programming part: Movement of each motor - either clockwise or anticlockwise is controlled by powering the motor with a polarity like: +5v at one end and 0v at another end which produces a clockwise rotation and 0v at one end and +5v at another end produces anticlockwise rotation. These motors are given polarity voltages for time span obtained by controlling them manually and correlating them with our hand motion. 
+The programming was done using Arduino Uno board. 
+* _ Working:_ Once the photo-diode receives a trigger signal from gluing robot, the robotic arm would work as in flow-chart. The outcome, is a paper bag on the platform. The human can now pick the bag and stack it.  The human needs to get ready with folded and open newspaper and place it on platform, collect the paper bag again and again. However the glue level has to be manually monitored. And replaced when low level is detected.  
+
+
