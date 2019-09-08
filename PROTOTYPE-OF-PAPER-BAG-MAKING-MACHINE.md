@@ -199,4 +199,15 @@ FIG:19 A screenshot of ATMega16A programming environment
 
 *  Arduino IDE: The Arduino Integrated Development Environment [8] - or Arduino Software (IDE) - contains a text editor for writing code, a message area, a text console, a toolbar with buttons for common functions and a series of menus. It connects to the Arduino hardware to upload programs and communicate with them. Programs written using Arduino Software (IDE) are called sketches. These sketches are written in the text editor and are saved with the file extension “.ino”. The editor has features for cutting/pasting and for searching/replacing text. The message area gives feedback while saving and exporting and also displays errors. The console displays text output by the Arduino Software (IDE), including complete error messages and other information. The bottom right-hand corner of the window displays the configured board and serial port. The toolbar buttons allow developer to verify and upload programs, create, open, and save sketches, and open the serial monitor. 
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/21.jpg?raw=true)
+
+FIG:20 a screenshot of Arduino IDE 
+
+***
+
+## V. 	RESULTS AND CONCLUSION 
+Thus, we have come up with a low-cost semi-automatic paperbag making machine. Since we have used Indian clone of OWI Robotic Arm, the total system cost is INR 3000. Currently the system can produce 1 paper-bag per minute. This is because of the 5V DC geared motor used in entire system. Also glue needs to be replaced frequently. Further one human assistance is required. However, the machine can be deployed in smallscale industries, homes, etc. and the paper-bag can be used for carrying vegetables and fruits, for small stationaries, can be used in medical shops for carrying medicines, etc. 
+
+
+***
 
