@@ -177,4 +177,17 @@ The programming was done using Arduino Uno board.
 ## IV. 	TOOLS REVIEW 
 
 ### Hardware Tools  
-1. USB-asp: USB-asp is a USB in-circuit programmer for Atmel AVR controllers, which is used to transfer .hex file from PC to the ATMega16 micro-controller board. It simply consists of an ATMega8 and a couple of passive components. The programmer uses a firmware-only USB driver, no special USB controller is needed, and that makes it low cost USB programmer. Important features are: Works under multiple platforms. Linux, Mac OS X and Windows are tested, Jumper for 5v supply, Header Pin to provide easy interface for various ISP header pin, SCK option to support targets with low clock speed (< 1,5MHz). 
+*  USB-asp: USB-asp is a USB in-circuit programmer for Atmel AVR controllers, which is used to transfer .hex file from PC to the ATMega16 micro-controller board. It simply consists of an ATMega8 and a couple of passive components. The programmer uses a firmware-only USB driver, no special USB controller is needed, and that makes it low cost USB programmer. Important features are: Works under multiple platforms. Linux, Mac OS X and Windows are tested, Jumper for 5v supply, Header Pin to provide easy interface for various ISP header pin, SCK option to support targets with low clock speed (< 1,5MHz). 
+
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/019.png?raw=true)
+
+FIG:18 USB-ASP programmer 
+
+***
+
+*   Screw-driver: Screw-drivers of different sizes are used throughout the development process, to fasten screws. 
+### Software Tools 
+1. 	AVRDUDE: AVR Downloader Uploader [5] - is a program for downloading and uploading the on-chip memories of Atmel‟s AVR microcontrollers. It can program the Flash and EEPROM, and where supported by the serial programming protocol, it can program fuse and lock bits. AVRDUDE also supplies a direct instruction mode allowing one to issue any programming instruction to the AVR chip regardless of whether AVRDUDE implements that specific feature of a particular chip. 
+1. 	Programmer’s Notepad: It is an open-source text editor [6] targeted at users who work with source code. Features are: Syntax highlighting, Text Clips for simple text insertion, Code folding/ outlining, Flexible Regular Expression support, Code navigation using Ctags, Projects for navigating large code bases, Extend using Python or C++. The program also contains menu commands that will help us compile the code and then transfer it into the microcontroller. 
+1. 	WinAVRTM : WinAVR [7] (pronounced "whenever") is a suite of executable, open source software development tools for the Atmel AVR series of RISC microprocessors hosted on the Windows platform. It includes the GNU GCC compiler for C and C++. WinAVR contains all the tools for developing on the AVR. This includes avr-gcc (compiler), AVRDUDE (programmer), avr-gdb (debugger), and more. WinAVR is used all over the world from hobbyists sitting in their damp basements, to schools, to commercial projects. WinAVR is comprised of many open source projects
+
