@@ -79,7 +79,7 @@ _ _**Priorities of Objectives**_ _
 
 |Problem Definition Version 1.2|
 |----|
-|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature with a dimension of 2 feet * 2 feet*3 feet . It should work on Mains power supply,costs less than Rs.5000 . Recycled papers,Newspapers should be used to make aesthetic paper bags without using Staples.| 
+|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature with a dimension of 2 feet * 2 feet*3 feet . It should costs less than Rs.5000 .Old papers,Newspapers should be used to make aesthetic paper bags without using Staples.| 
 
 **Table 5: Functions Established**
 
@@ -92,7 +92,7 @@ _ _**Priorities of Objectives**_ _
  
 |Problem Definition Version 1.3|
 |----|
-|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature with a base dimension of 2 feet * 2 feet . It should work on Mains power supply,costs around Rs.5000 and can be controlled through Buttons or Smartphone. Recycled papers,Newspapers should be used to make aesthetic paper bags without using Staples. Additionally the machine should finish the process with sound alert and on detecting any error in the process notify it and stop the process,Also with an alert when machine runs out of paper.|
+|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature with a dimension of  2 feet* 2 feet*3 feet  . It should costs less than Rs.5000 and can be controlled through Buttons or Smartphone. Recycled papers,Newspapers should be used to make aesthetic paper bags without using Staples. Additionally the machine should finish the process with sound alert and on detecting any error in the process notify it and stop the process also with an alert when machine runs out of paper.|
 
          
                                             
