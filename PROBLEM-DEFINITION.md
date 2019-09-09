@@ -64,7 +64,9 @@ _ _**Priorities of Objectives**_ _
 1. Automatic
 2. User Friendly
 3. Compact
-4. Aesthetics
+4. Light Weight
+5. Aesthetics
+
 
 |Problem Definition Version 1.1|
 |----|
