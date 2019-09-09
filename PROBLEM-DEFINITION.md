@@ -18,19 +18,18 @@
 |QUESTIONS |ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
  |------|-----|-----|-----|-----|
 |1. What is the operation mode desired? | Completely Automatic |YES|
-|2. How heavy should the machine be??| Light weight|YES|
+|2. How heavy should the machine be?| Light weight|YES|
 |3. How would you describe the finishing of the machine?|  Compact and Rigid|YES|
 |4. What is your budget?| Less than Rs.5000||YES|
 |5. Can we use staples in the process?|  No, staples not allowed  | |YES|
 |6. How should the machine be controlled? |  Buttons or through smartphone  |||YES|   
-|7. What should be the dimension of the base of your machine?|  (2 feet) *(2 feet)*(3 feet)||YES|
+|7. What should be the dimension of the base of your machine?|  (2 feet)*(2 feet)*(3 feet)||YES|
 |8. How should the paper bags be furnished? |Aesthetically good and neatly finished| YES|   
-|9. What should be the shape of your bag? |Flat base   |YES|               
-|10. How do you need the process finish to be indicated? | Through a sound alert|||YES|
-|11. Do you want any additional functions?|It should automatically detect any error, notify it and stop the process|||YES|
-|12. What should be your machine's locomotion? |  Portable machine |YES|||
-|13. How should the operation of the machine|User Friendly|YES|||
-|14. Do you want indication if machine runs out of paper?| | | |YES|
+|9. How do you need the process finish to be indicated? | Through a sound/LED alert|||YES|
+|10. Do you want any additional functions?|It should automatically detect any error, notify it and stop the process|||YES|
+|11. What should be your machine's locomotion? |  Portable machine |YES|||
+|12. How should the be operation of the machine?|User Friendly|YES|||
+|13. Do you want indication if machine runs out of paper?|Yes| | |YES|
 
 **Table 2:** 
 
