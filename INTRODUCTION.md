@@ -50,6 +50,7 @@ Now if we go in detail of Paper Bag making
 4. Cutting unit
 5. Folding unit
 6. Handle unit
+## EXAMPLE(Prototype_0)
 ### Principle
 The paper is fed into machine with the help of rollers which folds the paper and glues the side resulting in cylindrical shape. In the next step, one side of this cylindrical paper is closed and handle holes punched on the upper end.
 ### Working of a paper bag machine
