@@ -30,6 +30,7 @@
 |11. What should be your machine's locomotion? |  Portable machine |YES|||
 |12. How should the be operation of the machine?|User Friendly|YES|||
 |13. Do you want indication if machine runs out of paper?|Yes| | |YES|
+|14. What should be the speed of the machine?|At least 3 bags per minute||YES||
 
 **Table 2: Client's Objectives**
 
@@ -63,22 +64,22 @@ _ _**Priorities of Objectives**_ _
 
 |Problem Definition Version 1.1|
 |----|
-|Design a completely Automatic Paper Bag Making machine which is User friendly,Compact and Rigid in nature.It should make aesthetic and neatly finished paper bags.|
+|Design a completely Automatic Paper Bag Making machine which is User friendly,compact and light weighted in nature.It should produce aesthetic and neatly finished paper bags.|
 
 
 **Table 4: Identified Constraints**
 
 |Sn.no|Constraints|
 |---|---|
-|1.	|Recycled papers,newspaper should be used|
+|1.	|It should produce at least 3 bags/min|
 |2.	|Costs less than Rs.5000|
 |3.	|Staples cannot be used|
 |4.	|Dimension should be (2 feet) *(2 feet)*(3 feet)|
-|5.	|Paper bags should bear at least 100 grams|
+
 
 |Problem Definition Version 1.2|
 |----|
-|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & Rigid in nature with a dimension of 2 feet * 2 feet*3 feet . It should work on Mains power supply,costs less than Rs.5000 . Recycled papers,Newspapers should be used to make aesthetic paper bags that can withstand atleast 100 grams of weight,without using Staples.| 
+|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & Rigid in nature with a dimension of 2 feet * 2 feet*3 feet . It should work on Mains power supply,costs less than Rs.5000 . Recycled papers,Newspapers should be used to make aesthetic paper bags that can withstand at least 100 grams of weight,without using Staples.| 
 
 **Table 5: Functions Established**
 
