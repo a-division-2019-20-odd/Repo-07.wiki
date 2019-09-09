@@ -28,7 +28,7 @@
 |9. How do you need the process finish to be indicated? | Through a sound/LED alert|||YES|
 |10. Do you want any additional functions?|It should automatically detect any error, notify it and stop the process|||YES|
 |11. What should be your machine's locomotion? |  Portable machine |YES|||
-|12. How should the be operation of the machine?|User Friendly|YES|||
+|12. How should be the handling of the machine?|User Friendly|YES|||
 |13. Do you want indication if machine runs out of paper?|Yes| | |YES|
 |14. What should be the speed of the machine?|At least 3 bags per minute||YES||
 
