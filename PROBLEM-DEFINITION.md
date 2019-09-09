@@ -51,12 +51,14 @@
 
 **Table 4: Pair-wise Comparison Chart**
 
-|**OBJECTIVES**|Automatic|Compact|User Friendly|Aesthetics|Add Up|
-|---|---|---|---|---|---|
-|**Automatic**|---|1|1|1|3|
-|**Compact**|0|---|0|---|1|1|
-|**User Friendly**|0|1|---|1|2|
-|**Aesthetics**|---|---|---|---|0|
+|**OBJECTIVES**|Automatic|Compact|User Friendly|Aesthetics|Light Weight|Add Up|
+|---|---|---|---|---|---|---|
+|**Automatic**|---|1|1|1|1|4|
+|**Compact**|0|---|0|1|1|2|
+|**User Friendly**|0|1|---|1|1|3|
+|**Aesthetics**|0|0|0|---|0|0|
+|**Light Weight**|0|0|0|1|---|1|
+
 
 _ _**Priorities of Objectives**_ _
 1. Automatic
