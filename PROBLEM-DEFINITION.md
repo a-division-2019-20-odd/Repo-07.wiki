@@ -31,12 +31,7 @@
 |12. How should the be operation of the machine?|User Friendly|YES|||
 |13. Do you want indication if machine runs out of paper?|Yes| | |YES|
 
-**Table 2:** 
-
-|Observation and from literature survey |Requirements|
-|---|---|
-
-**Table 3: Client's Objectives**
+**Table 2: Client's Objectives**
 
 |Sn.No|Objectives|
 |---|---|
@@ -47,7 +42,7 @@
 |5.	|Aesthetics|
 
 
-**Table 4: Pair-wise Comparison Chart**
+**Table 3: Pair-wise Comparison Chart**
 
 |**OBJECTIVES**|Automatic|Compact|User Friendly|Aesthetics|Light Weight|Add Up|
 |---|---|---|---|---|---|---|
@@ -71,7 +66,7 @@ _ _**Priorities of Objectives**_ _
 |Design a completely Automatic Paper Bag Making machine which is User friendly,Compact and Rigid in nature.It should make aesthetic and neatly finished paper bags.|
 
 
-**Table 5: Identified Constraints**
+**Table 4: Identified Constraints**
 
 |Sn.no|Constraints|
 |---|---|
@@ -85,7 +80,7 @@ _ _**Priorities of Objectives**_ _
 |----|
 |Design a completely Automatic Paper Bag making machine which is User friendly,Compact & Rigid in nature with a dimension of 2 feet * 2 feet*3 feet . It should work on Mains power supply,costs less than Rs.5000 . Recycled papers,Newspapers should be used to make aesthetic paper bags that can withstand atleast 100 grams of weight,without using Staples.| 
 
-**Table 6: Functions Established**
+**Table 5: Functions Established**
 
 |Sn.no|Functions|
 |---|---|
