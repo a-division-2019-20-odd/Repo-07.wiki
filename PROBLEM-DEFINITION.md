@@ -39,14 +39,14 @@
 
 **Table 3: Client's Objectives**
 
-|Sl.No|Objectives|
+|Sn.No|Objectives|
 |---|---|
 |1.	|Automatic|
 |2.	|Compact |
 |3.	|Light Weight|
 |4.     |User Friendly|
 |5.	|Aesthetics|
-|6.	|Flat base|
+
 
 **Table 4: Pair-wise Comparison Chart**
 
