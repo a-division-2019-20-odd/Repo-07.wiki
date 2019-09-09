@@ -34,11 +34,13 @@
 |15. What should be the minimum weight that the bag can carry?|At least 100 grams||YES||
 |16. What should be shape of the bag?|Flattened base|YES|||
 |17. What kind of stationery do you want the bag to carry?|Pens,pencils,scales|YES|||
-|18. What should be the min length of the stationery ?|About 15-20 cms||YES||
-|19. What kind of papers material to be used?|Used paper,newspapers|YES|||
-|20. 
+|18. What kind of papers material to be used?|Only newspapers||YES||
 
-Table 2: 
+
+**Table 2: **
+|Observation and from literature survey|Requirements|
+|1. The machine should be portable|We need batteries|
+
 
 **Table 3: Client's Objectives**
 
@@ -79,10 +81,11 @@ _ _**Priorities of Objectives**_ _
 
 |Sn.no|Constraints|
 |---|---|
-|1.	|It should produce at least 3 bags/min|
+|1.	|It should produce at least 1 bags/min|
 |2.	|Costs less than Rs.5000|
 |3.	|Staples cannot be used|
-|4.	|Dimension should be (2 feet) *(2 feet)*(3 feet)|
+|4. |Only newspapers should be used|
+|5. |Flattened base|
 
 
 |Problem Definition Version 1.2|
@@ -94,13 +97,13 @@ _ _**Priorities of Objectives**_ _
 |Sn.no|Functions|
 |---|---|
 |1.	|Process finish to be indicated through a sound/LED alert|
-|2.	|It should automatically detect any error, notify it and stop the process|
-|3.	|Control using Smartphone|
-|4.     |Indicate when machine runs out of paper|
+|2.	|Control using Smartphone|
+|3.     |Indicate when machine runs out of paper|
+
  
 |Problem Definition Version 1.3|
 |----|
-|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature with a dimension of  2 feet* 2 feet*3 feet  . It should costs less than Rs.5000 and can be controlled through Buttons or Smartphone. Recycled papers,Newspapers should be used to make aesthetic paper bags without using Staples. Additionally the machine should finish the process with sound alert and on detecting any error in the process notify it and stop the process also with an alert when machine runs out of paper.|
+|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature . It should costs less than Rs.5000 and can be controlled through Buttons or Smartphone. only Newspapers should be used to make aesthetic paper bags without using Staples. Additionally the machine should finish the process with sound alert and on detecting any error in the process notify it and stop the process also with an alert when machine runs out of paper.|
 
          
                                             
