@@ -19,20 +19,28 @@
  |------|-----|-----|-----|-----|
 |1. What is the operation mode desired? | Completely Automatic |YES|
 |2. How heavy should the machine be?| Light weight|YES|
-|3. How would you describe the finishing of the machine?|  Compact and Rigid|YES|
+|3. How would you describe the structure of the machine?|  Compact and rigid |YES|
 |4. What is your budget?| Less than Rs.5000||YES|
 |5. Can we use staples in the process?|  No, staples not allowed  | |YES|
 |6. How should the machine be controlled? |  Buttons or through smartphone  |||YES|   
 |7. What should be the dimension of the base of your machine?|  (2 feet)*(2 feet)*(3 feet)||YES|
 |8. How should the paper bags be furnished? |Aesthetically good and neatly finished| YES|   
 |9. How do you need the process finish to be indicated? | Through a sound/LED alert|||YES|
-|10. Do you want any additional functions?|It should automatically detect any error, notify it and stop the process|||YES|
+|10. What will be the purpose of the paper bag?  |It should carry stationery|YES|||
 |11. What should be your machine's locomotion? |  Portable machine |YES|||
 |12. How should be the handling of the machine?|User Friendly|YES|||
 |13. Do you want indication if machine runs out of paper?|Yes| | |YES|
-|14. What should be the speed of the machine?|At least 3 bags per minute||YES||
+|14. What should be the speed of the machine?|At least 1 bag per minute||YES||
+|15. What should be the minimum weight that the bag can carry?|At least 100 grams||YES||
+|16. What should be shape of the bag?|Flattened base|YES|||
+|17. What kind of stationery do you want the bag to carry?|Pens,pencils,scales|YES|||
+|18. What should be the min length of the stationery ?|About 15-20 cms||YES||
+|19. What kind of papers material to be used?|Used paper,newspapers|YES|||
+|20. 
 
-**Table 2: Client's Objectives**
+Table 2: 
+
+**Table 3: Client's Objectives**
 
 |Sn.No|Objectives|
 |---|---|
@@ -43,7 +51,7 @@
 |5.	|Aesthetics|
 
 
-**Table 3: Pair-wise Comparison Chart**
+**Table 4: Pair-wise Comparison Chart**
 
 |**OBJECTIVES**|Automatic|Compact|User Friendly|Aesthetics|Light Weight|Add Up|
 |---|---|---|---|---|---|---|
@@ -67,7 +75,7 @@ _ _**Priorities of Objectives**_ _
 |Design a completely Automatic Paper Bag Making machine which is User friendly,compact and light weighted in nature.It should produce aesthetic and neatly finished paper bags.|
 
 
-**Table 4: Identified Constraints**
+**Table 5: Identified Constraints**
 
 |Sn.no|Constraints|
 |---|---|
@@ -81,7 +89,7 @@ _ _**Priorities of Objectives**_ _
 |----|
 |Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature with a dimension of 2 feet * 2 feet*3 feet . It should costs less than Rs.5000 .Old papers,Newspapers should be used to make aesthetic paper bags without using Staples.| 
 
-**Table 5: Functions Established**
+**Table 6: Functions Established**
 
 |Sn.no|Functions|
 |---|---|
