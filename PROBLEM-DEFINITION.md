@@ -33,7 +33,7 @@
 |14.	Do you want any additional functions? |It should automatically detect any error, notify it and stop the process|||YES|
 |15.	What should be your machine's locomotion? |  Portable machine |YES|||
 |16.    How should the operation of the machine|User Friendly|YES|||
-|17.    Do you want indication if machine runs out of paper?|||YES|
+|17.    Do you want indication if machine runs out of paper?| | | |YES|
 
 **Table 2:** 
 
@@ -44,11 +44,11 @@
 
 |Sl.No|Objectives|
 |---|---|
-|1.	|Completely Automatic|
-|2.	|Compact and Rigid|
+|1.	|Automatic|
+|2.	|Compact |
 |3.	|Light Weight|
 |4.     |User Friendly|
-|5.	|Aesthetically good and neatly finished|
+|5.	|Aesthetics|
 |6.	|Flat base|
 
 **Table 4: Pair-wise Comparison Chart**
@@ -92,10 +92,11 @@ _ _**Priorities of Objectives**_ _
 |1.	|Process finish to be indicated through a sound alert|
 |2.	|It should automatically detect any error, notify it and stop the process|
 |3.	|Control using Smartphone|
+4.      |Indicate when machine runs out of paper|
  
 |Problem Definition Version 1.3|
 |----|
-|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & Rigid in nature with a base dimension of 2 feet * 2 feet . It should work on Mains power supply,costs around Rs.5000 and can be controlled through Buttons or Smartphone. Recycled papers,Newspapers should be used to make aesthetic paper bags that can withstand atleast 100 grams of weight, without using Staples. Additionally the machine should finish the process with sound alert and on detecting any error in the process notify it and stop the process.Smartphone should also be an option of control.| 
+|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & Rigid in nature with a base dimension of 2 feet * 2 feet . It should work on Mains power supply,costs around Rs.5000 and can be controlled through Buttons or Smartphone. Recycled papers,Newspapers should be used to make aesthetic paper bags that can withstand atleast 100 grams of weight, without using Staples. Additionally the machine should finish the process with sound alert and on detecting any error in the process notify it and stop the process,Also with an alert when machine runs out of paper.Smartphone should also be an option of control.| 
 
          
                                             
