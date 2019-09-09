@@ -27,8 +27,7 @@
 |8. How should the paper bags be furnished? |Aesthetically good and neatly finished| YES|   
 |9. What should be the shape of your bag? |Flat base   |YES|               
 |10. How do you need the process finish to be indicated? | Through a sound alert|||YES|
-|11. Do you want any additional functions? |It should automatically detect any error, notify it and stop the 
- process|||YES|
+|11. Do you want any additional functions?|It should automatically detect any error, notify it and stop the process|||YES|
 |12. What should be your machine's locomotion? |  Portable machine |YES|||
 |13. How should the operation of the machine|User Friendly|YES|||
 |14. Do you want indication if machine runs out of paper?| | | |YES|
@@ -75,13 +74,13 @@ _ _**Priorities of Objectives**_ _
 
 **Table 5: Identified Constraints**
 
-|Sl.no|Constraints|
+|Sn.no|Constraints|
 |---|---|
 |1.	|Recycled papers,newspaper should be used|
-|2.	|Costs around Rs.5000|
+|2.	|Costs less than Rs.5000|
 |3.	|Staples cannot be used|
-|4.	|Base dimension should be (2 feet) *(2 feet)*(3 feet)|
-|5.	|Paper bags should bear atleast 100 grams|
+|4.	|Dimension should be (2 feet) *(2 feet)*(3 feet)|
+|5.	|Paper bags should bear at least 100 grams|
 
 |Problem Definition Version 1.2|
 |----|
@@ -89,16 +88,16 @@ _ _**Priorities of Objectives**_ _
 
 **Table 6: Functions Established**
 
-|Sl.no|Functions|
+|Sn.no|Functions|
 |---|---|
-|1.	|Process finish to be indicated through a sound alert|
+|1.	|Process finish to be indicated through a sound/LED alert|
 |2.	|It should automatically detect any error, notify it and stop the process|
 |3.	|Control using Smartphone|
-4.      |Indicate when machine runs out of paper|
+|4.     |Indicate when machine runs out of paper|
  
 |Problem Definition Version 1.3|
 |----|
-|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & Rigid in nature with a base dimension of 2 feet * 2 feet . It should work on Mains power supply,costs around Rs.5000 and can be controlled through Buttons or Smartphone. Recycled papers,Newspapers should be used to make aesthetic paper bags that can withstand atleast 100 grams of weight, without using Staples. Additionally the machine should finish the process with sound alert and on detecting any error in the process notify it and stop the process,Also with an alert when machine runs out of paper.Smartphone should also be an option of control.| 
+|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & Rigid in nature with a base dimension of 2 feet * 2 feet . It should work on Mains power supply,costs around Rs.5000 and can be controlled through Buttons or Smartphone. Recycled papers,Newspapers should be used to make aesthetic paper bags that can withstand at least 100 grams of weight, without using Staples. Additionally the machine should finish the process with sound alert and on detecting any error in the process notify it and stop the process,Also with an alert when machine runs out of paper.Smartphone should also be an option of control.| 
 
          
                                             
