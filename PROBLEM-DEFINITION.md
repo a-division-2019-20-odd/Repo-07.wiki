@@ -22,18 +22,17 @@
 |3. How would you describe the structure of the machine?|  Compact and rigid |YES|
 |4. What is your budget?| Less than Rs.5000||YES|
 |5. Can we use staples in the process?|  No, staples not allowed  | |YES|
-|6. What should be the dimension of the base of your machine?|  (2 feet)*(2 feet)*(3 feet)||YES|
-|7. How should the paper bags be furnished? |Aesthetically good and neatly finished| YES|   
-|8. How do you need the process finish to be indicated? | Through a sound/LED alert|||YES|
-|9. What will be the purpose of the paper bag?  |It should carry stationery|YES|||
-|10. What should be your machine's locomotion? |  Portable machine |YES|||
-|11. How should be the handling of the machine?|User Friendly|YES|||
-|12. Do you want indication if machine runs out of paper?|Yes| | |YES|
-|13. What should be the speed of the machine?|At least 1 bag per minute||YES||
-|14. What should be the minimum weight that the bag can carry?|At least 100 grams||YES||
-|15. What should be shape of the bag?|Flattened base|YES|||
-|16. What kind of stationery do you want the bag to carry?|Pens,pencils,scales|YES|||
-|17. What kind of papers material to be used?|Only newspapers||YES||
+|6. How should the paper bags be furnished? |Aesthetically good and neatly finished| YES|   
+|7. How do you need the process finish to be indicated? | Through a sound/LED alert|||YES|
+|8. What will be the purpose of the paper bag?  |It should carry stationery|YES|||
+|9. What should be your machine's locomotion? |  Portable machine |YES|||
+|10. How should be the handling of the machine?|User Friendly|YES|||
+|11. Do you want indication if machine runs out of paper?|Yes| | |YES|
+|12. What should be the speed of the machine?|At least 1 bag per minute||YES||
+|13. What should be the minimum weight that the bag can carry?|At least 100 grams||YES||
+|14. What should be shape of the bag?|Flattened base|YES|||
+|15. What kind of stationery do you want the bag to carry?|Pens,pencils,scales|YES|||
+|16. What kind of papers material to be used?|Only newspapers||YES||
 
 
 **Table 2: **
