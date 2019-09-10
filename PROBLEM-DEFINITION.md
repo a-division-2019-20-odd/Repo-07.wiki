@@ -22,7 +22,6 @@
 |3. How would you describe the structure of the machine?|  Compact and rigid |YES|
 |4. What is your budget?| Less than Rs.5000||YES|
 |5. Can we use staples in the process?|  No, staples not allowed  | |YES|
-|6. How should the machine be controlled? |  Buttons or through smartphone  |||YES|   
 |7. What should be the dimension of the base of your machine?|  (2 feet)*(2 feet)*(3 feet)||YES|
 |8. How should the paper bags be furnished? |Aesthetically good and neatly finished| YES|   
 |9. How do you need the process finish to be indicated? | Through a sound/LED alert|||YES|
@@ -50,7 +49,7 @@
 |2.	|Compact |
 |3.	|Light Weight|
 |4.     |User Friendly|
-|5.	|Aesthetics|
+|5.	|Paper bag should be finished aesthetically good|
 
 
 **Table 4: Pair-wise Comparison Chart**
@@ -59,22 +58,22 @@
 |---|---|---|---|---|---|---|
 |**Automatic**|---|1|1|1|1|4|
 |**Compact**|0|---|0|1|1|2|
-|**User Friendly**|0|1|---|1|1|3|
-|**Aesthetics**|0|0|0|---|0|0|
-|**Light Weight**|0|0|0|1|---|1|
+|**User Friendly**|0|1|---|0|0|1|
+|**Aesthetics**|0|1|1|---|1|3|
+|**Light Weight**|0|0|0|0|---|0|
 
 
 _ _**Priorities of Objectives**_ _
 1. Automatic
-2. User Friendly
+2. Aesthetics
 3. Compact
-4. Light Weight
-5. Aesthetics
+4. User Friendly
+5. Light Weight 
 
 
 |Problem Definition Version 1.1|
 |----|
-|Design a completely Automatic Paper Bag Making machine which is User friendly,compact and light weighted in nature.It should produce aesthetic and neatly finished paper bags.|
+|Design a completely Automatic Paper Bag Making machine which is User friendly,compact and light weighted in nature.It should produce aesthetically good and neatly finished paper bags.|
 
 
 **Table 5: Identified Constraints**
@@ -86,24 +85,23 @@ _ _**Priorities of Objectives**_ _
 |3.	|Staples cannot be used|
 |4. |Only newspapers should be used|
 |5. |Flattened base|
-
+|6.|Paper bag should  should carry at least 100 g of weight|
 
 |Problem Definition Version 1.2|
 |----|
-|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature with a dimension of 2 feet * 2 feet*3 feet . It should costs less than Rs.5000 .Old papers,Newspapers should be used to make aesthetic paper bags without using Staples.| 
+|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature. It should costs less than Rs.5000 .No staples should be used. Only Newspapers should be used to produce aesthetically good paper bags,with flattened base and the bag should carry at least 100 g of weight.| 
 
 **Table 6: Functions Established**
 
 |Sn.no|Functions|
 |---|---|
 |1.	|Process finish to be indicated through a sound/LED alert|
-|2.	|Control using Smartphone|
-|3.     |Indicate when machine runs out of paper|
+|2.     |Indicate when machine runs out of paper|
 
  
 |Problem Definition Version 1.3|
 |----|
-|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature . It should costs less than Rs.5000 and can be controlled through Buttons or Smartphone. only Newspapers should be used to make aesthetic paper bags without using Staples. Additionally the machine should finish the process with sound alert and on detecting any error in the process notify it and stop the process also with an alert when machine runs out of paper.|
+|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature,which should indicate that the process is finished with a sound/LED alert. It should costs less than Rs.5000 .No staples should be used.Only Newspapers should be used to produce aesthetically good paper bags with flattened base and the bag should carry at least 100 g of weight. Additionally the machine should finish the process with an alert when machine runs out of paper.|
 
          
                                             
