@@ -42,7 +42,7 @@
 |Observation and from literature survey|Requirements|
 |------|--------|
 |1. The machine should be portable|We need batteries|
-|2. The machine indicates when out of paper|We need weight sensors|
+|2. The machine indicates when out of paper and glue|We need weight sensors|
 |3. The machine is completely automatic|We only need buttons to turn on and off|
 
 
