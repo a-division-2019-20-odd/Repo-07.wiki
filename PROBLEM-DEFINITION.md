@@ -34,7 +34,7 @@
 |15. What kind of stationery do you want the bag to carry?|Pens,pencils,scales|YES|||
 |16. What kind of papers material to be used?|Only newspapers||YES||
 |17. Do you want paper bags stored in the machine?|Yes,in a box|||YES|
-|18. Do you want an indication when machine runs out of glue?|Yes|||YES|
+
 
 
 **Table 2: **
@@ -104,12 +104,12 @@ _ _**Priorities of Objectives**_ _
 |2.     |Indicate when machine runs out of paper and glue|
 |3.     |Store the manufactured paper bags in a box|
 |4.     |Machine should sense the paper and cut the paper to preset dimensions|
-|5.     |Machine should glue the folded bottom|
+|5.     |Machine should fold the bottom|
 
  
 |Problem Definition Version 1.3|
 |----|
-|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature,which should indicate the process with a sound/LED alert. It should costs less than Rs.5000 .No staples should be used.Only Newspapers should be used to produce aesthetically good paper bags with flattened base and should carry at least 100 g of weight.The machine should first sense the inserted paper,cut according to preset dimensions,fold the bottom and glue it. Additionally the machine should finish the process with an alert when machine runs out of paper and glue.|
+|Design a completely Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature,which should indicate the process with a sound/LED alert. It should costs less than Rs.5000 .No staples should be used.Only Newspapers should be used to produce aesthetically good paper bags with flattened base and should carry at least 100 g of weight.The machine should first sense the inserted paper,cut according to preset dimensions and fold the bottom . Additionally the machine should finish the process with an alert when machine runs out of paper and glue.|
 
          
                                             
