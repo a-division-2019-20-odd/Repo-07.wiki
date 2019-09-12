@@ -28,7 +28,7 @@
 |9. What should be your machine's locomotion? |  Portable machine |YES|||
 |10. How should be the handling of the machine?|User Friendly|YES|||
 |11. Do you want indication if machine runs out of paper?|Yes| | |YES|
-|12. What should be the speed of the machine?|At least 1 bag per minute||YES||
+|12. What should be the rate of output of the machine?|At least 1 bag per 2 minute||YES||
 |13. What should be the minimum weight that the bag can carry?|At least 100 grams||YES||
 |14. What should be shape of the bag?|Flattened base|YES|||
 |15. What kind of stationery do you want the bag to carry?|Pens,pencils,scales|YES|||
@@ -54,7 +54,7 @@
 |2.	|Compact |
 |3.	|Light Weight|
 |4.     |User Friendly|
-|5.	|Paper bag should be finished aesthetically good|
+|5.	|Aesthetically Paper bags|
 
 
 **Table 4: Pair-wise Comparison Chart**
