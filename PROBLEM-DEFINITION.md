@@ -21,7 +21,7 @@
 |2. How heavy should the machine be?| Light weight|YES|
 |3. How would you describe the structure of the machine?|  Compact and rigid |YES|
 |4. What is your budget?| Less than Rs.5000||YES|
-|5. Can we use staples in the process?|  No, staples not allowed  | |YES|
+|5. Can we use staples in the process?|  No | |YES|
 |6. How should the paper bags be furnished? |Aesthetically good and neatly finished| YES|   
 |7. How do you need the process finish to be indicated? | Through a LED alert|||YES|
 |8. What will be the purpose of the paper bag?  |It should carry stationery|YES|||
@@ -109,7 +109,7 @@ _ _**Priorities of Objectives**_ _
  
 |Problem Definition Version 1.3|
 |----|
-|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature,which should indicate the process completion with a LED alert. It should costs less than Rs.5000 .With no Staples and only Newspapers aesthetically good paper bags,with flattened base should be produced. And should carry at least 100 g of weight.The machine should first sense the inserted paper,cut according to preset dimensions and fold the bottom . Additionally the machine should finish the process with an alert when machine runs out of paper.|
+|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature,which should indicate the process completion with a LED alert. It should costs less than Rs.5000 .With no Staples and only Newspapers aesthetically good paper bags,with flattened base should be produced. And should carry at least 100 g of weight.The machine should first sense the inserted paper,cut according to preset dimensions,fold the bottom and sore the furnished bags . Additionally the machine should finish the process with an alert when machine runs out of paper.|
 
          
                                             
