@@ -33,4 +33,16 @@ Functions of the subsystem
 5.	Store the paper bags
 6.	Alert when machine runs out of paper
 
+# User Interaction- System Behavior
+
+|**User-interaction**|**System behavior**|
+|----------------|---------------|
+|Turn on         |Gets activated      |
+|                |Alerts to feed in paper|
+|Inserts paper|Intake of paper|
+| |Transfer to next junction|
+||Cutting of paper|
+||Folding of paper|
+||Alert for process completion|
+||Stores paper bag| 
 
