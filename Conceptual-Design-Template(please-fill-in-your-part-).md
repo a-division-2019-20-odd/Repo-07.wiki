@@ -1,17 +1,4 @@
-1. Black box representation
 
-2. List of main functions of a system
-
-3. User Interaction- System Behavior table
-
-4. Functional Tree
-
-5. Glass box representation showing the flow of all inputs (material, data and energy. Although no much focus is given on energy)
-
-6. Morphological chart
-
-7. Minimum 4 concepts
-# # # ACTUAL CONTENT STARTS FROM HERE:
 # Problem Definition
 Design an Automatic Paper Bag making machine which is User friendly, Compact & light weighted in nature, which should indicate the process completion with a LED alert. It should cost less than Rs.5000. With no Staples and only Newspapers aesthetically good paper bags. And should carry at least 100 g of weight. The machine should first sense the inserted paper, cut according to pre-set dimensions, fold the bottom and store the furnished bags. Additionally, the machine should finish the process with an alert when machine runs out of paper.
 
