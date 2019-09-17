@@ -30,10 +30,10 @@
 |11. Do you want indication if machine runs out of paper?|Yes| | |YES|
 |12. What should be the rate of output of the machine?|At least 1 bag per 2 minute||YES||
 |13. What should be the minimum weight that the bag can carry?|At least 100 grams||YES||
-|14. What should be shape of the bag?|Flattened base|YES|||
+|14. Do you want paper bags stored in the machine?|Yes|||YES|
 |15. What kind of stationery do you want the bag to carry?|Pens,pencils,scales|YES|||
 |16. What kind of papers material to be used?|Only newspapers||YES||
-|17. Do you want paper bags stored in the machine?|Yes|||YES|
+
 
 
 
