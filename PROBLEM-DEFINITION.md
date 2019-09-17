@@ -94,7 +94,7 @@ _ _**Priorities of Objectives**_ _
 
 |Problem Definition Version 1.2|
 |----|
-|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature. It should costs less than Rs.5000 .With no Staples and only Newspapers aesthetically good paper bags,with flattened base should be produced.The bag should carry at least 100 g of weight.| 
+|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature. It should costs less than Rs.5000 .With no Staples and only Newspapers aesthetically good paper bags.The bag should carry at least 100 g of weight.| 
 
 **Table 6: Functions Established**
 
@@ -109,7 +109,7 @@ _ _**Priorities of Objectives**_ _
  
 |Problem Definition Version 1.3|
 |----|
-|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature,which should indicate the process completion with a LED alert. It should costs less than Rs.5000 .With no Staples and only Newspapers aesthetically good paper bags,with flattened base should be produced. And should carry at least 100 g of weight.The machine should first sense the inserted paper,cut according to preset dimensions,fold the bottom and sore the furnished bags . Additionally the machine should finish the process with an alert when machine runs out of paper.|
+|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature,which should indicate the process completion with a LED alert. It should costs less than Rs.5000 .With no Staples and only Newspapers aesthetically good paper bags. And should carry at least 100 g of weight.The machine should first sense the inserted paper,cut according to preset dimensions,fold the bottom and sore the furnished bags . Additionally the machine should finish the process with an alert when machine runs out of paper.|
 
          
                                             
