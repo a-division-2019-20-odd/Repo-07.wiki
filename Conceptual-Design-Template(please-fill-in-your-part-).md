@@ -48,5 +48,4 @@ Functions of the subsystem
 
 # Functional Tree
 
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/function.png?raw=true)
-
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/function2.PNG?raw=true)
