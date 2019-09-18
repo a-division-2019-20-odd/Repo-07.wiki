@@ -33,7 +33,7 @@ Functions of the subsystem
 ||Alert for process completion|
 ||Stores paper bag| 
 
-# Functional Tree
+# Functions Tree
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/function2.PNG?raw=true)
 
