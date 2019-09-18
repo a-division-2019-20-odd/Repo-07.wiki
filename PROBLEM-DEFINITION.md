@@ -37,7 +37,7 @@
 
 
 
-**Table 2: **
+**Table 2:** 
 
 |Observation and from literature survey|Requirements|
 |------|--------|
@@ -85,12 +85,11 @@ _ _**Priorities of Objectives**_ _
 
 |Sn.no|Constraints|
 |---|---|
-|1.	|It should produce at least 1 bags/min|
+|1.	|It should produce at least 1 bags/2 min|
 |2.	|Costs less than Rs.5000|
 |3.	|Staples cannot be used|
 |4. |Only newspapers should be used|
-|5. |Flattened base|
-|6.|Paper bag should  should carry at least 100 g of weight|
+|5.|Paper bag should  should carry at least 100 g of weight|
 
 |Problem Definition Version 1.2|
 |----|
