@@ -102,7 +102,7 @@ _ _**Priorities of Objectives**_ _
 |1.	|Process finish to be indicated through a LED alert|
 |2.     |Indicate when machine runs out of paper|
 |3.     |Store the manufactured paper bags|
-|4.     |Machine should sense the paper and cut the paper to preset dimensions|
+|4.     ||
 |5.     |Machine should fold the bottom|
 
  
