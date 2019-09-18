@@ -12,7 +12,6 @@ Inputs and Outputs of the system
 
 ![black box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Annotation%202019-09-17%20200721.png)
 
-
 Functions of the subsystem
 1.	Accept the paper inserted
 2.	Cut the paper to pre-set dimensions
@@ -43,4 +42,5 @@ Functions of the subsystem
 
 Concept 1:
 ![concept 1](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190917_225333.jpg)
-![Concept 2](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190918_105320.jpg?raw=true)
+Concept 3:
+https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190918_130631.jpg
