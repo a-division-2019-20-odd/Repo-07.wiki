@@ -10,7 +10,7 @@ Inputs and Outputs of the system
 |Paper |LED alert for process completion|
 |   |Alert when machine runs out of paper|
 
-![black box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Annotation%202019-09-17%20200721.png)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/BLACK.PNG?raw=true)
 
 Functions of the subsystem
 1.	Accept the paper inserted
