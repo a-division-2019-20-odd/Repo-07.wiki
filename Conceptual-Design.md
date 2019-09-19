@@ -41,7 +41,7 @@ Functions of the subsystem
 Morphological chart
 
 |Functions|Mean 1|Mean 2|Mean 3|
-|---|---|---|---|---|
+|---|---|---|---|
 |Paper Insertion|Conveyor Belt|
 |Crafting|Stitching|Glue|Interlocking|
 |Alert|Led|Sound|
