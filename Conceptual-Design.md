@@ -33,7 +33,7 @@ Functions of the subsystem
 
 # Functions Tree
 
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/function2.PNG?raw=true)
+
 
 ## Glass box
 
