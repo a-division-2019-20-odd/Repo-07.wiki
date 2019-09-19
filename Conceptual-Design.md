@@ -40,9 +40,11 @@ Functions of the subsystem
 
 Morphological chart
 
-|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|Functions|Mean 1|Mean 2|Mean 3|
 |---|---|---|---|---|
-|
+|Paper Insertion|Conveyor Belt|
+|Crafting|Stitching|Glue|Interlocking|
+|Alert|Led|Sound|
 
 Concept 1:
 ![concept 1](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190917_225333.jpg)
