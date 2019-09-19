@@ -39,6 +39,7 @@ Functions of the subsystem
 ![glass box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Capture.PNG)
 
 Morphological chart
+
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---|---|---|---|---|
 |
