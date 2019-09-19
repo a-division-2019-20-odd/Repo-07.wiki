@@ -52,5 +52,12 @@ Concept 1:
 * Paper is cut using the blades
 * Then folded in half 
 * Then stitching is done to seal it
+
 Concept 2:
 ![concept 2](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190918_130631.jpg)
+
+Concept 3:
+![c 3](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190918_105320.jpg)
+
+Concept 4:
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190918_112731.jpg)Concept 5:
