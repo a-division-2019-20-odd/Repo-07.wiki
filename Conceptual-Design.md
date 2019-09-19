@@ -35,8 +35,9 @@ Functions of the subsystem
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/function2.PNG?raw=true)
 
-#glass box
-![glass box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Capture.PNG)
+## Glass box
+
+![glass box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Annotation%202019-09-19%20135550.png?raw=true)
 
 Morphological chart
 
