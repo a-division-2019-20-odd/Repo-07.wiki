@@ -40,6 +40,11 @@ Functions of the subsystem
 #glass box
 ![glass box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Capture.PNG)
 
+Morphological chart
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|---|---|---|---|---|
+|Folding|
+
 Concept 1:
 ![concept 1](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190917_225333.jpg)
 Concept 2:
