@@ -1,6 +1,6 @@
 
 # Problem Definition
-Design an Automatic Paper Bag making machine which is User friendly, Compact & light weighted in nature, which should indicate the process completion with a LED alert. It should cost less than Rs.5000. Aesthetically good paper bags to be made without using staples a should carry at least 100 g of weight. The machine should first sense the inserted paper,  fold the bottom and store the furnished bags. Additionally, the machine should finish the process with an alert when machine runs out of paper.
+Design an Automatic Paper Bag making machine which is User friendly, Compact & light weighted in nature, which should indicate the process completion with a LED alert. It should cost less than Rs.5000. Aesthetically good paper bags that should carry at least 100 g of weight.Staples should not be used. The machine should first sense the inserted paper,layer the papers, fold the bottom and store the furnished bags. Additionally, the machine should finish the process with an alert when machine runs out of paper.
 
 Inputs and Outputs of the system
 
