@@ -45,13 +45,19 @@ Functions of the subsystem
 
 |**User-interaction**|**System behavior**|
 |----------------|---------------|
-|Turn on         |Gets activated      |
-|                |Alerts to feed in paper|
-|Inserts paper|Intake of paper|
-| |Transfer to next junction|
-||Folding of paper|
+|Turn on	|Alert for refilling paper if needed|
+ ||  		Gets activated|
+||Alerts to feed in paper|
+|Insert paper|	Intake of paper|
+||Transfer to next junction|
+||Layer the paper|
+||Store the layered paper|
+||Take the layered paper|
+||Transfer to next junction|
+||Folding of layered paper|
+||Seal the edges|
 ||Alert for process completion|
-||Stores paper bag| 
+||Stores paper bag|
 
 # Functions Tree
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/finction.PNG?raw=true)
