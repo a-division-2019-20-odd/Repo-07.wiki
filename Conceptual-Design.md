@@ -75,9 +75,9 @@ Morphological chart
 
 |Functions|Mean 1|Mean 2|Mean 3|
 |---|---|---|---|
-|Paper Insertion|Conveyor Belt|
+|Paper Insertion|Conveyor Belt|Sliding Base|
 |Shaping|Folding clamp|
-|Sealing|Stitching|Glue|Interlocking|
+|Sealing|Stitching|Glue|Interlocking|Tape|
 |Alert|Led|Sound|
 
 ## Concept 1
