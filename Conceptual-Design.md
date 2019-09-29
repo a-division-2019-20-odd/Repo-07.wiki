@@ -26,6 +26,7 @@ Inputs and Outputs of the system
 |---|---|
 |Paper|Paper bags |
 |Electricity |Process Completion Alert|
+***
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/BLACK%20BOX.jpg)
 
@@ -56,13 +57,19 @@ Functions of the subsystem
 ||Alert for process completion|
 ||Stores paper bag|
 
+***
+
 # Functions Tree
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/FN1%20TREE.jpg)
+
+***
 
 
 ## Glass box
 
 ![glass box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/GLASS%20BOX.jpg)
+
+***
 
 Morphological chart
 
