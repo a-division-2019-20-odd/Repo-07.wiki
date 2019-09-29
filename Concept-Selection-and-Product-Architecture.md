@@ -41,6 +41,9 @@ _ _**Priorities of Objectives**_ _
 |3. Compact|
 |4. User Friendly|
 |5. Light Weight|
+|+ Score|
+|- Score|
+|Total|
 
 
 
