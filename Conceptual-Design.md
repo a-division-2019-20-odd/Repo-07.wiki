@@ -31,7 +31,7 @@ Inputs and Outputs of the system
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/BLACK%20BOX.jpg)
 
 Functions of the subsystem
-1.	Accept the paper inserted
+1.	Intake the paper
 2.	Layer the paper
 3.	Store the layered paper
 4.	Fold the paper
@@ -45,10 +45,9 @@ Functions of the subsystem
 
 |**User-interaction**|**System behavior**|
 |----------------|---------------|
-|Turn on	|Alert for refilling paper if needed|
- ||  		Gets activated|
+|Turn on	|Gets activated|
 ||Alerts to feed in paper|
-|Insert paper|	Intake of paper|
+|Feed paper|	Intake of paper|
 ||Transfer to next junction|
 ||Layer the paper|
 ||Store the layered paper|
@@ -60,7 +59,7 @@ Functions of the subsystem
 ||Stores paper bag|
 
 # Functions Tree
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/finction.PNG?raw=true)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/FUNCTION%20TREE.jpg)
 
 
 ## Glass box
@@ -72,7 +71,8 @@ Morphological chart
 |Functions|Mean 1|Mean 2|Mean 3|
 |---|---|---|---|
 |Paper Insertion|Conveyor Belt|
-|Crafting|Stitching|Glue|Interlocking|
+|Shaping|Folding clamp|
+|Sealing|Stitching|Glue|Interlocking|
 |Alert|Led|Sound|
 
 ## Concept 1
