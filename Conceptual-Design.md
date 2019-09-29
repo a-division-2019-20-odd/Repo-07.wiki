@@ -38,7 +38,6 @@ Functions of the subsystem
 5.	Seal the edges
 6.	Alert on the completion of process
 7.	Store the paper bags
-8.	Alert when machine runs out of paper
 
 
 # User Interaction- System Behavior
@@ -59,7 +58,7 @@ Functions of the subsystem
 ||Stores paper bag|
 
 # Functions Tree
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/FUNCTION%20TREE.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/FN1%20TREE.jpg)
 
 
 ## Glass box
