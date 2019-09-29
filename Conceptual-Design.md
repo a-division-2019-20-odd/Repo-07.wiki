@@ -10,7 +10,7 @@ Inputs and Outputs of the system
 |Paper |LED alert for process completion|
 |   |Alert when machine runs out of paper|
 
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/BLACK.PNG?raw=true)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/BLACK%20BOX.jpg)
 
 Functions of the subsystem
 1.	Accept the paper inserted
@@ -37,7 +37,7 @@ Functions of the subsystem
 
 ## Glass box
 
-![glass box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Capture.png)
+![glass box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/GLASS%20BOX.jpg)
 
 Morphological chart
 
@@ -47,17 +47,3 @@ Morphological chart
 |Crafting|Stitching|Glue|Interlocking|
 |Alert|Led|Sound|
 
-Concept 1:
-![concept 1](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190917_225333.jpg)
-* Paper is cut using the blades
-* Then folded in half 
-* Then stitching is done to seal it
-
-Concept 2:
-![concept 2](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190918_130631.jpg)
-
-Concept 3:
-![c 3](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190918_105320.jpg)
-
-Concept 4:
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190918_112731.jpg)Concept 5:
