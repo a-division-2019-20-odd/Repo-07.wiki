@@ -1,4 +1,22 @@
 
+Include the following points in created wiki page
+
+1. Black box representation
+
+2. List of main functions of a system
+
+3. User Interaction- System Behavior table
+
+4. Functional Tree
+
+5. Glass box representation showing the flow of all inputs (material, data and energy. Although no much focus is given on energy)
+
+6. Morphological chart
+
+7. Minimum 4 concepts
+
+***
+
 # Problem Definition
 Design an Automatic Paper Bag making machine which is User friendly, Compact & light weighted in nature, which should indicate the process completion with a LED alert. It should cost less than Rs.5000. Aesthetically good paper bags that should carry at least 100 g of weight.Staples should not be used. The machine should first sense the inserted paper,layer the papers, fold the bottom and store the furnished bags. Additionally, the machine should finish the process with an alert when machine runs out of paper.
 
@@ -6,18 +24,22 @@ Inputs and Outputs of the system
 
 |INPUT|OUTPUT|
 |---|---|
-|Electricity|Paper bags |
-|Paper |LED alert for process completion|
-|   |Alert when machine runs out of paper|
+|Paper|Paper bags |
+|Electricity |Process Completion Alert|
+|   |Paper Refill Alert|
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/BLACK%20BOX.jpg)
 
 Functions of the subsystem
 1.	Accept the paper inserted
-2.	Fold the paper
-3.	Alert on the completion of process
-4.	Store the paper bags
-5.	Alert when machine runs out of paper
+2.	Layer the paper
+3.	Store the layered paper
+4.	Fold the paper
+5.	Seal the edges
+6.	Alert on the completion of process
+7.	Store the paper bags
+8.	Alert when machine runs out of paper
+
 
 # User Interaction- System Behavior
 
