@@ -28,7 +28,7 @@ Inputs and Outputs of the system
 |Electricity |Process Completion Alert|
 ***
 
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/BLACK%20BOX.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/BLACK%20BOX%20FIN.png)
 
 Functions of the subsystem
 1.	Intake the paper
@@ -67,7 +67,7 @@ Functions of the subsystem
 
 ## Glass box
 
-![glass box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/GLASS%20BOX.jpg)
+![glass box](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/GLAAS%20BOX%20FIN.png)
 
 ***
 
