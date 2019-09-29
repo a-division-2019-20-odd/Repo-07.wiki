@@ -69,7 +69,7 @@ The best concept selected is Design 1
 
 |Subsystem|Energy interaction|Material Interaction|Data Interaction|
 |---|---|---|---|
-|1.	Insertion||Intake of paper||
+|1.     Insertion||Intake of paper|
 |2.	Layering||Forming a single sheet from multiple layers||
 |3.	Shaping||Paper folding||
 |4.	Sealing||Closing the paper edges|
