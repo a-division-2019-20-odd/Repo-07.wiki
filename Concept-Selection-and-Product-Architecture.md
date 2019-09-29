@@ -32,4 +32,15 @@ _ _**Priorities of Objectives**_ _
 |4. User Friendly|5|
 |5. Light Weight|2|
 
+**__PUGH CHART__**
+
+|Objectives|Design|Design|Design|Design|
+|---|---|---|---|---|
+|1. Automatic|
+|2. Aesthetics|
+|3. Compact|
+|4. User Friendly|
+|5. Light Weight|
+
+
 
