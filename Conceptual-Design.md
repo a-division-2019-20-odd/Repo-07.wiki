@@ -18,7 +18,7 @@ Include the following points in created wiki page
 ***
 
 # Problem Definition
-Design an Automatic Paper Bag making machine which is User friendly, Compact & light weighted in nature, which should indicate the process completion with a LED alert. It should cost less than Rs.5000. Aesthetically good paper bags that should carry at least 100 g of weight.Staples should not be used. The machine should first sense the inserted paper,layer the papers, fold the bottom and store the furnished bags. Additionally, the machine should finish the process with an alert when machine runs out of paper.
+Design an Automatic Paper Bag making machine which is User friendly, Compact & light weighted in nature, which should indicate the process completion with a LED alert. It should cost less than Rs.5000. Aesthetically good paper bags that should carry at least 100 g of weight.Staples should not be used. The machine should first sense the inserted paper,layer the papers, fold,seal the edges and store the furnished bags. Additionally, the machine should alert on completion of process.
 
 Inputs and Outputs of the system
 
@@ -26,7 +26,6 @@ Inputs and Outputs of the system
 |---|---|
 |Paper|Paper bags |
 |Electricity |Process Completion Alert|
-|   |Paper Refill Alert|
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/BLACK%20BOX.jpg)
 
@@ -75,7 +74,7 @@ Morphological chart
 |Alert|Led|Sound|
 
 ## Concept 1
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/New%20Doc%202019-09-29%2017.34.55_1.jpg?raw=true)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/NEWDESSIGN1.jpg)
 
 ### FUNCTIONS:
 1. Layering is done by folding 
