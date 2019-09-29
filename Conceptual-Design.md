@@ -91,3 +91,6 @@ Morphological chart
 5. Bag dispatches into collector 
 6. Layering is semi-automatic
 7. Controlled timing of glue nozzles  
+
+Concept 2:
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190929_211020.jpg)
