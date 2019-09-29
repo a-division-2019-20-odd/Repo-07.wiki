@@ -47,3 +47,14 @@ Morphological chart
 |Crafting|Stitching|Glue|Interlocking|
 |Alert|Led|Sound|
 
+## Concept 1
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/New%20Doc%202019-09-29%2017.34.55_1.jpg?raw=true)
+
+### FUNCTIONS:
+1. Layering is done by folding 
+2. Use conveyor belts
+3. Layered paper folded to make the bag
+4. Slider to shift paper bag into the press
+5. Bag dispatches into collector 
+6. Layering is semi-automatic
+7. Controlled timing of glue nozzles  
