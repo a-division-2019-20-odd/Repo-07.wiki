@@ -94,3 +94,7 @@ Morphological chart
 
 Concept 2:
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190929_211020.jpg)
+1.Sliding base plate carries paper 
+2.Stiching is used to layer and then seal the edges
+3.Folding clamp is used to shape the layered paper
+4.Stored in a container
