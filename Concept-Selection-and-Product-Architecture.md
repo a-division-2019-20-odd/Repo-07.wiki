@@ -1,19 +1,3 @@
-Create a wiki page with name " Concept Selection and Product Architecture " in GitHub repository
-
-Include the following points in created wiki page
-
-1. Weights assigned to prioritized objectives
-2. Pugh chart
-3. Justification of Pugh chart
-4. Selected design
-5. Clustering of sub-function and functions in to sub system in glass box/function tree.
-6. Identified list of subsystems
-7. Functional tree Vs Component hierarchy
-8.System Interaction details table(for all the subsystems)
-
-ACTUAL CONTENTS STARTS HERE.
-
-***
 
 _ _**Priorities of Objectives**_ _
 1. Automatic
@@ -34,16 +18,65 @@ _ _**Priorities of Objectives**_ _
 
 **__PUGH CHART__**
 
-|Objectives|Design|Design|Design|Design|
+|Objectives|Design 1|Design 2|Design|Design|
 |---|---|---|---|---|
-|1. Automatic|
-|2. Aesthetics|
-|3. Compact|
-|4. User Friendly|
-|5. Light Weight|
-|+ Score|
-|- Score|
-|Total|
+|1. Automatic|DATUM|+|
+|2. Aesthetics|DATUM|0|
+|3. Compact|DATUM|--|
+|4. User Friendly|DATUM|+|
+|5. Light Weight|DATUM|--|
+|+ Score|0|13|
+|- Score|0|14|
+|Total|0|-1|
+
+The best concept selected is Design 1
+
+
+**Justifications:**
+
+#### Design 1:
+
+|Objectives|Justification|
+|---|---|
+|1. Automatic|DATUM|
+|2. Aesthetics|DATUM|
+|3. Compact|DATUM|
+|4. User Friendly|DATUM|
+|5. Light Weight|DATUM|
+
+#### Design 2:
+
+|Objectives|Justification|
+|---|---|
+|1. Automatic|The whole process is automatic|
+|2. Aesthetics|The aesthetics of bags produced are similar|
+|3. Compact|Stitching unit and sliding plate takes larger space|
+|4. User Friendly|Lesser interaction with machine|
+|5. Light Weight|Stitching unit and sliding plate is bulky |
+
+**Identified subsystems:**
+
+|Sl No.|Subsytems|
+|---|---|
+|1.|	Insertion|
+|2.|	Layering|
+|3.|	Shaping|
+|4.|	Sealing|
+|5.|	Alert|
+|6.|	Store|
+
+**System Interactions details:**
+
+|Subsystem|Energy interaction|Material Interaction|Data Interaction|
+|---|---|---|---|
+|1.	Insertion||Intake of paper||
+|2.	Layering||Forming a single sheet from multiple layers||
+|3.	Shaping||Paper folding||
+|4.	Sealing||Closing the paper edges|
+|5.	Alert|Electrical energy converted to sound or light||signal from the sensors on process completion|
+|6.	Store||Stacking paper bags||
+
+
 
 
 
