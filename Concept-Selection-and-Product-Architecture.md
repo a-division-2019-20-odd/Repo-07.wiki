@@ -76,6 +76,17 @@ The best concept selected is Design 1
 |5.	Alert|Electrical energy converted to sound or light||signal from the sensors on process completion|
 |6.	Store||Stacking paper bags||
 
+Design3:
+
+|Objectives|Justification|
+|---|---|
+|1. Automatic|The whole process is semiautomatic|
+|2. Aesthetics|The aesthetics of ba
+|3. Compact|Folding unit plate takes large space|
+|4. User Friendly|includes interaction with machine|
+|5. Light Weight|Folding and  |
+
+
 
 
 
