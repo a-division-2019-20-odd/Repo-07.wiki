@@ -18,16 +18,16 @@ _ _**Priorities of Objectives**_ _
 
 **__PUGH CHART__**
 
-|Objectives|Design 1|Design 2|Design|Design|
+|Objectives|Design 1|Design 2|Design3|Design|
 |---|---|---|---|---|
-|1. Automatic|DATUM|+|
-|2. Aesthetics|DATUM|0|
-|3. Compact|DATUM|--|
-|4. User Friendly|DATUM|+|
-|5. Light Weight|DATUM|--|
-|+ Score|0|13|
-|- Score|0|14|
-|Total|0|-1|
+|1. Automatic|DATUM|+|+|
+|2. Aesthetics|DATUM|0|-|
+|3. Compact|DATUM|--|-|
+|4. User Friendly|DATUM|+|+|
+|5. Light Weight|DATUM|--|--|
+|+ Score|0|13|13|
+|- Score|0|14|17|
+|Total|0|-1|-4|
 
 The best concept selected is Design 1
 
