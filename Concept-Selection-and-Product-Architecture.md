@@ -86,6 +86,8 @@ Design3:
 |4. User Friendly|includes interaction with machine|
 |5. Light Weight|Folding unit is bulky |
 
+**Identified subsystems:**
+
 |Sl No.|Subsytems|
 |---|---|
 |1.|	Insertion|
@@ -94,6 +96,7 @@ Design3:
 |4|	Storing|
 
 
+**System Interactions details:**
 
 |Subsystem|Energy interaction|Material Interaction|Data Interaction|
 |---|---|---|---|
