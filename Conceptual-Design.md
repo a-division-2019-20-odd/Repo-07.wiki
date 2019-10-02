@@ -98,3 +98,12 @@ Concept 2:
 2.Stiching is used to layer and then seal the edges
 3.Folding clamp is used to shape the layered paper
 4.Stored in a container
+
+### Concept 3:
+
+
+FUNCTIONS:
+1. Layering is done by locking the machine at one side and overlapping the papers.
+1. Gluing arrangement
+1. Folding arrangement
+1. Storing unit
