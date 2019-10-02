@@ -100,6 +100,7 @@ Concept 2:
 4.Stored in a container
 
 ### Concept 3:
+![3](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_5745.jpg)
 
 
 FUNCTIONS:
