@@ -84,10 +84,23 @@ Design3:
 |2. Aesthetics|The aesthetics of ba
 |3. Compact|Folding unit plate takes large space|
 |4. User Friendly|includes interaction with machine|
-|5. Light Weight|Folding and  |
+|5. Light Weight|Folding unit is bulky |
+
+|Sl No.|Subsytems|
+|---|---|
+|1.|	Insertion|
+|2.|    Gluing|
+|3.|	Layering|
+|4|	Storing|
 
 
 
+|Subsystem|Energy interaction|Material Interaction|Data Interaction|
+|---|---|---|---|
+|1. Insertion||Intake of paper| |
+|2.Gluing||Gluing between the papers||
+|3.Layering||Forming a single sheet from multiple layers||
+|4.Storing||Stores the paper||
 
 
 
