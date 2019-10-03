@@ -109,7 +109,7 @@ FUNCTIONS:
 3. Folding arrangement
 4. Storing unit
 ## Concept 4:
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Screenshot_2019-10-03-13-18-37-18.png)
 
 ### FUNCTIONS:
 1. Rack and pinion gear drive is used to stick tape
