@@ -74,7 +74,7 @@ Functions of the subsystem
 Morphological chart
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|---|---|---|---|
+|---|---|---|---|---|
 |Paper Insertion|Conveyor Belt|Sliding Base|***|Hand|
 |Shaping|Folding clamp|***|Hydrolic lift|
 |Sealing|Stitching|Glue|Interlocking|Tape|
@@ -115,5 +115,5 @@ FUNCTIONS:
 1. Rack and pinion gear drive is used to stick tape
 2. Hydrolic lift is used for folding
 3. Robotic arm is used to store bags
-4. store in a container
+4. stored in a container
  
