@@ -105,6 +105,14 @@ Concept 2:
 
 FUNCTIONS:
 1. Layering is done by locking the machine at one side and overlapping the papers.
-1. Gluing arrangement
-1. Folding arrangement
-1. Storing unit
+2. Gluing arrangement
+3. Folding arrangement
+4. Storing unit
+## Concept 4:
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/)
+
+### FUNCTIONS:
+1. Rack and pinion gear drive is used to stick tape
+2.Hydrolic lift is used for folding
+3.Robotic arm is used to store bags
+ 
