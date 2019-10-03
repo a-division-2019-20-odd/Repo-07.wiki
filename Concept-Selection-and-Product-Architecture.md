@@ -105,5 +105,33 @@ Design3:
 |3.Layering||Forming a single sheet from multiple layers||
 |4.Storing||Stores the paper||
 
+#### Design 4:
+
+|Objectives|Justification|
+|---|---|
+|1. Automatic|The whole process is semiautomatic|
+|2. Aesthetics|The aesthetics of bags produced are similar|
+|3. Compact|Rack and pionion gear drive need more space |
+|4. User Friendly|More interaction with machine for on and off of particular machine at particular interval of time|
+|5. Light Weight|Hydrolic lift is bulky |
 
 
+**Identified subsystems:**
+
+|Sl No.|Subsytems|
+|---|---|
+|1.|	Insertion|
+|2.|    Gluing|
+|3.|	Layering|
+|4|	Storing|
+
+
+**System Interactions details:**
+
+|Subsystem|Energy interaction|Material Interaction|Data Interaction|
+|---|---|---|---|
+|1. Insertion||Intake of paper| |
+|2.Taping||Taping between the papers||
+|3.Folding||Folding paper||
+|4.Storing||Stores the paper||
+|5.Alert|Electrical energy converted to sound or light||signal from the sensors on process completion|
