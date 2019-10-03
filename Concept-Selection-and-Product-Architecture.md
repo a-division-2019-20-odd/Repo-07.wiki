@@ -134,4 +134,4 @@ Design3:
 |2.Taping||Taping between the papers||
 |3.Folding||Folding paper||
 |4.Storing||Stores the paper||
-|5.Alert|Electrical energy converted to sound or light||signal from the sensors on process completion|
+|5.Alert|Electrical energy converted to light||signal from the ir sensors on process completion|
