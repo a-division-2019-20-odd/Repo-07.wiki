@@ -73,12 +73,12 @@ Functions of the subsystem
 
 Morphological chart
 
-|Functions|Mean 1|Mean 2|Mean 3|
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---|---|---|---|
-|Paper Insertion|Conveyor Belt|Sliding Base|
-|Shaping|Folding clamp|
+|Paper Insertion|Conveyor Belt|Sliding Base||Hand|
+|Shaping|Folding clamp||    |hyprolic lift|
 |Sealing|Stitching|Glue|Interlocking|Tape|
-|Alert|Led|Sound|
+|Alert|Led|Sound||      |Display|
 
 ## Concept 1
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/NEWDESSIGN1.jpg)
