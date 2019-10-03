@@ -115,4 +115,5 @@ FUNCTIONS:
 1. Rack and pinion gear drive is used to stick tape
 2. Hydrolic lift is used for folding
 3. Robotic arm is used to store bags
+4. store in a container
  
