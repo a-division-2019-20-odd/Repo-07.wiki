@@ -44,6 +44,17 @@ The best concept selected is Design 1
 |4. User Friendly|DATUM|
 |5. Light Weight|DATUM|
 
+**System Interactions details:**
+
+|Subsystem|Energy interaction|Material Interaction|Data Interaction|
+|---|---|---|---|
+|1.     Insertion||Intake of paper|
+|2.	Layering||Forming a single sheet from multiple layers||
+|3.	Shaping||Paper folding||
+|4.	Sealing||Closing the paper edges|
+|5.	Alert|Electrical energy converted to sound or light||signal from the sensors on process completion|
+|6.	Store||Stacking paper bags||
+
 #### Design 2:
 
 |Objectives|Justification|
