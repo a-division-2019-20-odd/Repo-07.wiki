@@ -75,8 +75,8 @@ Morphological chart
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---|---|---|---|---|
-|Paper Insertion|Conveyor Belt|Sliding Base|Robotic arm|**|
-|Shaping|Folding clamp|Hydrolic lift|****|
+|Paper Insertion|Conveyor Belt|Sliding Base|Robotic arm|Rotor|
+|Shaping|Folding clamp|Hydrolic lift|pulley weight|
 |Sealing|Stitching|Glue|Interlocking|Tape|
 |Alert|Led|Sound|Display||
 
