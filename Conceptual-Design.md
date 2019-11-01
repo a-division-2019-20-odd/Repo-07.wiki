@@ -84,13 +84,10 @@ Morphological chart
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20191101_214021.jpg)
 
 ### FUNCTIONS:
-1. Layering is done by folding 
-2. Use conveyor belts
-3. Layered paper folded to make the bag
-4. Slider to shift paper bag into the press
-5. Bag dispatches into collector 
-6. Layering is semi-automatic
-7. Controlled timing of glue nozzles  
+1. Rotors are used for intake of paper
+2. Layered paper folded by use of weight to make the bag
+3. Piston is used to stick glue properly
+4. Bag dispatches into collector 
 
 Concept 2:
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190929_211020.jpg)
