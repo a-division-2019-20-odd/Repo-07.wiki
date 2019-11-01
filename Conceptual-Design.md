@@ -100,8 +100,7 @@ Concept 2:
 ### Concept 3:
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_5745.jpg)
 
-
-###FUNCTIONS:
+### FUNCTIONS:
 1. Layering is done by locking the machine at one side and overlapping the papers.
 2. Gluing arrangement
 3. Folding arrangement
