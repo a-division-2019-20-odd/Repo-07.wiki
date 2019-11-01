@@ -81,7 +81,7 @@ Morphological chart
 |Alert|Led|Sound|Display||
 
 ## Concept 1
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/NEWDESSIGN1.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20191101_214021.jpg)
 
 ### FUNCTIONS:
 1. Layering is done by folding 
@@ -94,6 +94,7 @@ Morphological chart
 
 Concept 2:
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG_20190929_211020.jpg)
+### FUNCTIONS:
 1.Sliding base plate carries paper 
 2.Stiching is used to layer and then seal the edges
 3.Folding clamp is used to shape the layered paper
