@@ -51,9 +51,8 @@ The best concept selected is Design 1
 |1.     Insertion||Intake of paper|
 |2.	Layering||Forming a single sheet from multiple layers||
 |3.	Shaping||Paper folding||
-|4.	Sealing||Closing the paper edges|
-|5.	Alert|Electrical energy converted to sound or light||signal from the sensors on process completion|
-|6.	Store||Stacking paper bags||
+|4.	Alert|Electrical energy converted to sound or light||signal from the sensors on process completion|
+|5.	Store||Stacking paper bags||
 
 #### Design 2:
 
