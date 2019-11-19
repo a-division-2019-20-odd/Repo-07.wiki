@@ -6,6 +6,7 @@
 4. The weight moves downwards and take the paper along with it  folding it through the small gap.
 5. Then the weight is again pulled back to its previous position.
 
-## Fabrication:
-Base: Foam sheet 
+## UPDATES:
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191119-WA0009.jpg?raw=true)
+
  
