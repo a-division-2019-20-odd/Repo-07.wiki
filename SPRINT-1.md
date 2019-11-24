@@ -8,5 +8,9 @@
 
 ## UPDATES:
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191119-WA0009.jpg?raw=true)
+ 
+### REPLACEMENTS
+Foam sheet(base) - Plywood(base).
+Foam sheet linkage mechanism - Acrylic linkage mechanism.
 
  
