@@ -13,4 +13,14 @@
 1. Foam sheet(base) - Plywood(base).
 2. Foam sheet linkage mechanism - Acrylic linkage mechanism.
 
+### COMPONENTS:
+1.	Bob (weighs around 450 grams)
+2.	Nylon strings (2 strings are layered with each other [a pair])
+3.	Aluminium pipe 
+(to wind and unwind the strings to move the bob vertically)
+4.	30 RPM Motor (to rotate the aluminium shaft)  
+5.	Foam towers [a pair] (the string runs over pulleys to meet the bob)
+6.	Static pulley (attached on the top of foam towers)
+
+
  
