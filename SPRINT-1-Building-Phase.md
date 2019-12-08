@@ -11,6 +11,8 @@ e.    Built sub system image.
 ## c.    Interaction aspect details.
 ## d.    Program.
 ## e.    Built sub system image.
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191125-WA0010.jpg?raw=true)
+
 ###  WORKING:
 1.	This mechanism is for the intake of the paper (cut in pre-set dimensions)
 2.	The IR Sensor detects the paper and the roller starts rotating in the direction to pull the paper in
@@ -20,7 +22,7 @@ e.    Built sub system image.
   
 
 ### UPDATES:
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191125-WA0010.jpg?raw=true)
+
 
 
 
