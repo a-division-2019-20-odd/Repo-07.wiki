@@ -5,6 +5,7 @@
 3.	Then the glue again starts to rotate back to its previous position
 
 ### UPDATES:
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191127-WA0015.jpg?raw=true)
 
 ### COMPONENTS:
 1.	PVC pipe (The glue is filled in the pipe)
