@@ -3,7 +3,7 @@
 2.	The IR Sensor detects the paper and the roller starts rotating in the direction to pull the paper in
 3.	The roller stops after the paper has reached its appropriate position
 
-## Updates:
+### Updates:
 
 
 ### COMPONENTS:
