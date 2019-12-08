@@ -48,7 +48,7 @@
 The rollers were made using PVC pipes of dimensions according to the need. For increasing the thickness if the PVC pipes double tape were used. Rubber bands were used to maintain friction between the paper and the roller.
 
 ## Integration test results:
-### Results
+
 The rollers are synchronizing with the system. The DC motor is powered by a 12 V adapter.
 
 ## COMPONENTS:
