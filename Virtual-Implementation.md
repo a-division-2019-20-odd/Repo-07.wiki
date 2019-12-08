@@ -64,3 +64,7 @@ Motor sizing
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/ms3.jpg)
 Battery sizing
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/ps.jpg)
+
+***
+
+f. Attachments of all the 3D part model
