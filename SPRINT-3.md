@@ -7,7 +7,8 @@
 5. Then the weight is again pulled back to its previous position.
 
 ### UPDATES:
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191119-WA0009.jpg?raw=true)
+
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191203-WA0006.jpg?raw=true)
  
 ### REPLACEMENTS
 1. Foam sheet(base) - Plywood(base).
