@@ -1,33 +1,18 @@
-***
-**requisites on this page!  **
-
-submit the Questions (engineer asking client)
-
-Answers
-
-Segregation of answers as objectives constraints and functions
-
-Pair-wise comparison chart (pcc)
-
-Prioritized objective list
-
-problem definition v1.1 (obj)
-
-V1.2 (obj + constraints)
 
 V1.3 (obj + constraints  + functions)
 
-***
+
 |1.Designers: |
 |---|
 |i.  Shreesh|
-|ii. Siddhant|
-|iii. Sathyam|
-|iv.  Akshay|
+|ii. Akshay|
+|iii. Siddhant|
+|iv. Sathyam|
+
 
 |2.Clients: |
 |---|
-|PROF Sushma 
+|PROF Sushma |
 
 |3.Users: |
 |---|
@@ -43,16 +28,16 @@ V1.3 (obj + constraints  + functions)
 |4. What is your budget?| Less than Rs.5000||YES|
 |5. Can we use staples in the process?|  No | |YES|
 |6. How should the paper bags be furnished? |Aesthetically good and neatly finished| YES|   
-|7. How do you need the process finish to be indicated? | Through a LED alert|||YES|
+|7. Do you want the process finish to be indicated? |Not necessary |||YES|
 |8. What will be the purpose of the paper bag?  |It should carry stationery|YES|||
-|9. What should be your machine's locomotion? |  Portable machine |YES|||
+|9. What should be your machine's locomotion? | Static |YES|||
 |10. How should be the handling of the machine?|User Friendly|YES|||
-|11. Do you want indication if machine runs out of paper?|Yes| | |YES|
+|11. Do you want indication if machine runs out of paper?|No| | |YES|
 |12. What should be the rate of output of the machine?|At least 1 bag per 2 minute||YES||
 |13. What should be the minimum weight that the bag can carry?|At least 100 grams||YES||
 |14. Do you want paper bags stored in the machine?|Yes|||YES|
 |15. What kind of stationery do you want the bag to carry?|Pens,pencils,scales|YES|||
-|16. What kind of papers material to be used?|Only newspapers||YES||
+|16. What kind of papers material to be used?|Suitable ones||YES||
 
 
 
@@ -61,9 +46,8 @@ V1.3 (obj + constraints  + functions)
 
 |Observation and from literature survey|Requirements|
 |------|--------|
-|1. The machine should be portable|We need batteries|
-|2. The machine indicates when out of paper |We need weight sensors|
-|3. The machine is completely automatic|We only need buttons to turn on and off|
+|1. The machine should be static|We AC power supply|
+|2. The machine is completely automatic|We will use sensors|
 
 
 **Table 3: Client's Objectives**
@@ -108,27 +92,23 @@ _ _**Priorities of Objectives**_ _
 |1.	|It should produce at least 1 bags/2 min|
 |2.	|Costs less than Rs.5000|
 |3.	|Staples cannot be used|
-|4. |Only newspapers should be used|
-|5.|Paper bag should  should carry at least 100 g of weight|
+|4.|Paper bag should  should carry at least 100 g of weight|
 
 |Problem Definition Version 1.2|
 |----|
-|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature. It should costs less than Rs.5000 With aesthetically good paper bags made of only newspaper. No use of staples.The bag should carry at least 100 g of weight.| 
+|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature. It should costs less than Rs.5000 With aesthetically good paper bags . No use of staples.The bag should carry at least 100 g of weight.| 
 
 **Table 6: Functions Established**
 
 |Sn.no|Functions|
 |---|---|
-|1.	|Process finish to be indicated through a LED alert|
-|2.     |Indicate when machine runs out of paper|
-|3.     |Store the manufactured paper bags|
-|4.     ||
-|5.     |Machine should fold the bottom|
+|1.     |Store the manufactured paper bags|
+|2.     |Machine should fold the bottom|
 
  
 |Problem Definition Version 1.3|
 |----|
-|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature,which should indicate the process completion with a LED alert. It should costs less than Rs.5000 With aesthetically good paper bags made of only newspaper. No use of staples.And should carry at least 100 g of weight.The machine should first sense the inserted paper,cut according to preset dimensions,fold the bottom and store the furnished bags . Additionally the machine should alert when machine runs out of paper.|
+|Design an Automatic Paper Bag making machine which is User friendly,Compact & light weighted in nature. It should costs less than Rs.5000 With aesthetically good paper bags made of suitable papers. No use of staples.And should carry at least 100 g of weight.The machine should first sense the inserted paper, fold the bottom and store the furnished bags.|
 
          
                                             
