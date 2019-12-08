@@ -12,8 +12,8 @@
 ## Fabrication plan
 |Steps|Solutions|
 |---|---|
-|**Objectives **| To make rollers |
-|**Materials **| Nylon rod / Acrylic sheet / PVC pipes |
-|**Material chosen **| PVC pipes |
-|**Reason **| Cheaper and easily available |
+|**Objectives**| To make rollers |
+|**Materials**| Nylon rod / Acrylic sheet / PVC pipes |
+|**Material chosen**| PVC pipes |
+|**Reason**| Cheaper and easily available |
          
