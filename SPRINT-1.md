@@ -1,3 +1,11 @@
+ Sprint building phase
+a.    Sub system name.
+b.    Fabrication plan.
+c.    Interaction aspect details.
+d.    Program.
+e.    Built sub system image.
+
+
 # ROLLER MECHANISM
 ###  WORKING:
 1.	This mechanism is for the intake of the paper (cut in pre-set dimensions)
