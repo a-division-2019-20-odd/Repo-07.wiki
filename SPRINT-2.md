@@ -1,9 +1,10 @@
-# Working principle:
+# GLUING MECHANISM
+###  WORKING:
 1.	This mechanism is based on applying glue on the paper along with synchronizing with the roller
 2.	Once the roller intakes the paper the glue pipe starts rotating and pours the glue on the paper.
 3.	Then the glue again starts to rotate back to its previous position
 
-### Updates:
+### UPDATES:
 
 ### COMPONENTS:
 1.	PVC pipe (The glue is filled in the pipe)
