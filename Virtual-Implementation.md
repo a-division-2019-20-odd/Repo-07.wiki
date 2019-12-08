@@ -12,6 +12,16 @@ f.     Attachments of all the 3D part model (.ipt files) and assembly (.iam file
 ***
 
 ***
+##a.    Image of 3D modeling
+
+Subsystems
+1.	Intake
+2.	Glueing
+3.	Folding
+4.	Pressing
+System Integrated
+***
+
 ##b.    Circuit diagram
 
 ### Subsystems
@@ -32,4 +42,11 @@ System Integrated
 ##c.    Flowchart
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/ARDUINO%20FLOWCHART.png)
+
+***
+
+##d.    BOM(Bill of material) of the system.
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/bom1.jpeg)
+
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/bom2.jpeg)
 
