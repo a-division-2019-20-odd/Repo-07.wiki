@@ -6,11 +6,18 @@ d.    Program.
 e.    Built sub system image.
 
 
-## a.    Sub system name: INTAKE
+##  a.    Sub system name: INTAKE
+## b.    Fabrication plan.
+## c.    Interaction aspect details.
+## d.    Program.
+## e.    Built sub system image.
 ###  WORKING:
 1.	This mechanism is for the intake of the paper (cut in pre-set dimensions)
 2.	The IR Sensor detects the paper and the roller starts rotating in the direction to pull the paper in
 3.	The roller stops after the paper has reached its appropriate position
+
+
+  
 
 ### UPDATES:
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191125-WA0010.jpg?raw=true)
