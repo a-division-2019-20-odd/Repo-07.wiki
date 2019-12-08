@@ -1,23 +1,12 @@
-***
-**requisites on this page!**
 
-1. Weights assigned to prioritized objectives
-2. Pugh chart
-3. Justification of Pugh chart
-4. Selected design
-5. Clustering of sub-function and functions in to sub system in glass box/function tree.
-6. Identified list of subsystems
-7. Functional tree Vs Component hierarchy
-8.System Interaction details table(for all the subsystems
-***
-_ _**Priorities of Objectives**_ _
+### Priorities of Objectives
 1. Automatic
 2. Aesthetics
 3. Compact
 4. User Friendly
 5. Light Weight 
 
-**__Weights assigned to prioritized objectives__**
+### Weights assigned to prioritized objectives
 
 |Objectives|Weightage|
 |---|---|
@@ -27,7 +16,7 @@ _ _**Priorities of Objectives**_ _
 |4. User Friendly|5|
 |5. Light Weight|2|
 
-**__PUGH CHART__**
+### PUGH CHART
 
 |Objectives|Design 1|Design 2|Design3|Design|
 |---|---|---|---|---|
@@ -43,9 +32,9 @@ _ _**Priorities of Objectives**_ _
 The best concept selected is Design 1
 
 
-**Justifications:**
+### Justifications:
 
-#### Design 1:
+##  Design 1:
 
 |Objectives|Justification|
 |---|---|
@@ -65,7 +54,7 @@ The best concept selected is Design 1
 |4.	Alert|Electrical energy converted to sound or light||signal from the sensors on process completion|
 |5.	Store||Stacking paper bags||
 
-#### Design 2:
+##  Design 2:
 
 |Objectives|Justification|
 |---|---|
@@ -97,7 +86,7 @@ The best concept selected is Design 1
 |5.	Alert|Electrical energy converted to sound or light||signal from the sensors on process completion|
 |6.	Store||Stacking paper bags||
 
-Design3:
+## Design 3:
 
 |Objectives|Justification|
 |---|---|
@@ -126,7 +115,7 @@ Design3:
 |3.Layering||Forming a single sheet from multiple layers||
 |4.Storing||Stores the paper||
 
-#### Design 4:
+## Design 4:
 
 |Objectives|Justification|
 |---|---|
