@@ -7,8 +7,6 @@
 ***
 # _**INTAKE**_
 ***
-# Building phase
-
 ## Fabrication plan
 |Steps|Solutions|
 |---|---|
@@ -50,6 +48,14 @@
 1.	This mechanism is for the intake of the paper (cut in pre-set dimensions)
 2.	The IR Sensor detects the paper and the roller starts rotating in the direction to pull the paper in
 3.	The roller stops after the paper has reached its appropriate position
+
+## Functionality test report:
+### Report  
+The rollers were made using PVC pipes of dimensions according to the need. For increasing the thickness if the PVC pipes double tape were used. Rubber bands were used to maintain friction between the paper and the roller.
+
+## Integration test results:
+### Results
+The rollers are synchronizing with the system. The DC motor is powered by a 12 V adapter.
 
 ## COMPONENTS:
 1.	PVC pipe (Acts as the roller)
