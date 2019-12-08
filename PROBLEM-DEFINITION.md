@@ -1,3 +1,21 @@
+***
+**requisites on this page!  **
+
+submit the Questions (engineer asking client)
+
+Answers
+
+Segregation of answers as objectives constraints and functions
+
+Pair-wise comparison chart (pcc)
+
+Prioritized objective list
+
+problem definition v1.1 (obj)
+
+V1.2 (obj + constraints)
+
+V1.3 (obj + constraints  + functions)
 
 ***
 |1.Designers: |
