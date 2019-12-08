@@ -55,3 +55,12 @@ System Integrated
 
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/bom2.jpeg)
 
+***
+
+e. Motor sizing and Battery sizing of the system
+Motor sizing
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/ms1.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/ms2.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/ms3.jpg)
+Battery sizing
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/ps.jpg)
