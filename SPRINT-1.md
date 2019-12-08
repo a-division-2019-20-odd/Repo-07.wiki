@@ -1,9 +1,10 @@
-# Working principle:
+#
+###  WORKING:
 1.	This mechanism is for the intake of the paper (cut in pre-set dimensions)
 2.	The IR Sensor detects the paper and the roller starts rotating in the direction to pull the paper in
 3.	The roller stops after the paper has reached its appropriate position
 
-### Updates:
+### UPDATES:
 
 
 ### COMPONENTS:
