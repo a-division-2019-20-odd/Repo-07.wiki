@@ -47,15 +47,15 @@
 ### Report  
 The rollers were made using PVC pipes of dimensions according to the need. For increasing the thickness if the PVC pipes double tape were used. Rubber bands were used to maintain friction between the paper and the roller.
 
-## Integration test results:
-
-The rollers are synchronizing with the system. The DC motor is powered by a 12 V adapter.
-
 ## COMPONENTS:
 1.	PVC pipe (Acts as the roller)
 2.	PVC caps (to keeps the pipe in perfect position)
 3.	Aluminium pipe (To attach the DC motor with the pipe)
 4.	60 RPM DC motor (used to rotate the rollers)
+
+## Integration test results:
+
+The intake system is synchronized with the system.
 
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/roll.jpg?raw=true)
