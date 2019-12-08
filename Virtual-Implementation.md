@@ -11,8 +11,11 @@ e.    Motor sizing and Battery sizing of the system.
 f.     Attachments of all the 3D part model (.ipt files) and assembly (.iam files). Also make a zip folder of all files and upload it.
 ***
 
+***
 ##b.    Circuit diagram
-Subsystems
+
+### Subsystems
+
 1.	Intake
 ![Intake](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/intake_subsystem_circuit.jpg)
 2.	Glueing
@@ -23,3 +26,10 @@ Subsystems
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/Pressing_subsytem_circuit.jpg)
 System Integrated
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/PROJECT_FINAL_bb.jpg)
+
+***
+
+##c.    Flowchart
+
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/ARDUINO%20FLOWCHART.png)
+
