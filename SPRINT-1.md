@@ -16,4 +16,37 @@
 |**Materials**| Nylon rod / Acrylic sheet / PVC pipes |
 |**Material chosen**| PVC pipes |
 |**Reason**| Cheaper and easily available |
+
+## Program
+
+ `void setup() `
+`{`
+ `pinMode(30,OUTPUT);  `
+ `pinMode(31,OUTPUT);`
+ 
+`pinMode(8,INPUT);     `
+  `Serial.begin(9600);`
+`}`
+ 
+`void loop()`
+`{`
+`digitalWrite(m1,HIGH);`
+  `digitalWrite(m2,HIGH);`
+
+  `if(digitalRead(ir)!=1)`
+`{  delay(1000);`
+  `digitalWrite(m1,HIGH);`
+  `digitalWrite(m2,LOW);`
+  `delay(500);`
+  `digitalWrite(m1,HIGH); `
+  `digitalWrite(m2,HIGH);`
+  `delay(500);`
+  `digitalWrite(m1,HIGH); `
+  `digitalWrite(m2,LOW);`
+  `delay(1000)`
+`} `
+
+
+
+
          
