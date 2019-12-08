@@ -7,6 +7,8 @@
 
 ### UPDATES:
 
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191203-WA0004.jpg?raw=true)
+
 ### COMPONENTS:
 1.	Foam sheets (used to make block, wall and supports)
 2.	Sponge (attached on the surface of block)
