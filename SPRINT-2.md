@@ -88,6 +88,9 @@ Glue will be filled into container through these holes , also the will fall down
 ## Integration test results
 The gluing container which is connected to a stepper motor is synchronized with the system 
 
+***
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/glue_mec.jpg?raw=true)
 
+***
 
  
