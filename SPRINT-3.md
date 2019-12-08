@@ -52,5 +52,8 @@ The bob was cut into dimensions according to the need. The bob was tied with nyl
 ## Integration test results
 The folding mechanism is synchronized with the system
 
+***
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/folder.jpg?raw=true)
+***
  
 
