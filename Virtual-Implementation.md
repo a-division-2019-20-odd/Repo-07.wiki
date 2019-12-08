@@ -16,10 +16,15 @@ f.     Attachments of all the 3D part model (.ipt files) and assembly (.iam file
 
 Subsystems
 1.	Intake
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/roller%20.jpg)
 2.	Glueing
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/glue.jpg)
 3.	Folding
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/pressing.jpg)
 4.	Pressing
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/folding.jpg)
 System Integrated
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/final_assembly.jpg)
 ***
 
 ##b.    Circuit diagram
