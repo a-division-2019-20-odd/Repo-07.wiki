@@ -10,9 +10,10 @@
 # Building phase
 
 ## Fabrication plan
+|Steps|Solutions|
 |---|---|
-|**OBJECTIVES :**| To make rollers |
-|**Materials :**| Nylon rod / Acrylic sheet / PVC pipes |
-|**Material chosen :**| PVC pipes |
-|**Reason :**| Cheaper and easily available |
-|---|---|         
+|**Objectives **| To make rollers |
+|**Materials **| Nylon rod / Acrylic sheet / PVC pipes |
+|**Material chosen **| PVC pipes |
+|**Reason **| Cheaper and easily available |
+         
