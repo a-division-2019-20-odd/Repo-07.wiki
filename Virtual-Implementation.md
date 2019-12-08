@@ -68,3 +68,4 @@ Battery sizing
 ***
 
 f. Attachments of all the 3D part model
+[3d_model_zip](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/3d_model_zip.zip)
