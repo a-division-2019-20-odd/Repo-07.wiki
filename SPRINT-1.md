@@ -5,7 +5,7 @@
 3.	The roller stops after the paper has reached its appropriate position
 
 ### UPDATES:
-
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/IMG-20191125-WA0010.jpg?raw=true)
 
 
 
