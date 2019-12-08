@@ -57,6 +57,10 @@
 3.	Aluminium pipe (To attach the DC motor with the pipe)
 4.	60 RPM DC motor (used to rotate the rollers)
 
+***
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/roll.jpg?raw=true)
+
+***
 
 
 
