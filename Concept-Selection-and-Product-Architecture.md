@@ -119,8 +119,8 @@ The best concept selected is Design 1
 
 |Objectives|Justification|
 |---|---|
-|1. Automatic|The whole process is semiautomatic|
-|2. Aesthetics|The aesthetics of bags produced are similar|
+|1. Automatic|The whole process is not completely automatic|
+|2. Aesthetics|The aesthetics of bags produced is similar|
 |3. Compact|Rack and pionion gear drive need more space |
 |4. User Friendly|More interaction with machine for on and off of particular machine at particular interval of time|
 |5. Light Weight|Hydrolic lift is bulky |
