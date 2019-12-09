@@ -10,31 +10,35 @@
 
 ## Program:
  
-`void setup ()`
-`{`
- `pinMode(32,OUTPUT);`
-  `pinMode(33,OUTPUT);`
-`}`
-`void loop()`
-`{`
-`digitalWrite(m31,LOW);        //pulley drops`
-   `digitalWrite(m32,HIGH); `
-   `delay(3000);`
+```
 
-  `digitalWrite(m31,HIGH);        //pulley stops`
-   `digitalWrite(m32,HIGH); `
-   `delay(500);`
+void setup ()
+{
+ pinMode(32,OUTPUT);
+  pinMode(33,OUTPUT);
+}
+void loop()`
+{
+   digitalWrite(m31,LOW);        //pulley drops
+   digitalWrite(m32,HIGH); 
+   delay(3000);
+
+  digitalWrite(m31,HIGH);        //pulley stops
+   digitalWrite(m32,HIGH); 
+   delay(500);
    
    
-   `digitalWrite(m31,HIGH);         //pulley rolled back`
-   `digitalWrite(m32,LOW); `
-   `delay(3000);`
+   digitalWrite(m31,HIGH);         //pulley rolled back
+   digitalWrite(m32,LOW); 
+   delay(3000);
 
    
-   `digitalWrite(m31,HIGH);         //pulley stops`
-   `digitalWrite(m32,HIGH); `
+   digitalWrite(m31,HIGH);         //pulley stops
+   digitalWrite(m32,HIGH); 
 
-`}`
+}
+
+```
 
 ## COMPONENTS:
 1.	Bob (weighs around 450 grams)
