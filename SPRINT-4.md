@@ -9,28 +9,32 @@
 |**Reason**|Light weight so less load on the motor |
 
 ## Program:
-`void setup()`
-`{`
- `pinMode(34,OUTPUT);`
-  `pinMode(35,OUTPUT);`
-`}`
-`void loop()`
-`{`
- `digitalWrite(m41,HIGH);        //block press`
-   `digitalWrite(m42,LOW); `
-   `delay(1500);`
+```
+
+void setup()
+{
+ pinMode(34,OUTPUT);
+  pinMode(35,OUTPUT);
+}
+void loop()
+{
+   digitalWrite(m41,HIGH);        //block press
+   digitalWrite(m42,LOW); 
+   delay(1500);
    
-   `digitalWrite(m41,LOW);         //block stops`
-   `digitalWrite(m42,LOW); `
-   `delay(500);`
+   digitalWrite(m41,LOW);         //block stops
+   digitalWrite(m42,LOW); 
+   delay(500);
     
-  `digitalWrite(m41,LOW);         //block back`
-   `digitalWrite(m42,HIGH); `
-   `delay(500);`
+  digitalWrite(m41,LOW);         //block back
+   digitalWrite(m42,HIGH); 
+  delay(500);
    
-   `digitalWrite(m41,LOW);         //block stops`
-   `digitalWrite(m42,LOW); `
-  `} `
+   digitalWrite(m41,LOW);         //block stops
+   digitalWrite(m42,LOW); 
+  } 
+
+```
 
 ## WORKING:
 1. The paper which has been glued is being folded by folding mechanism.
