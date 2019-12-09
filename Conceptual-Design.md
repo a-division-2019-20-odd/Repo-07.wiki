@@ -1,24 +1,5 @@
 
 
-***
-**requisites on this page!**
-
-1. Black box representation
-
-2. List of main functions of a system
-
-3. User Interaction- System Behavior table
-
-4. Functional Tree
-
-5. Glass box representation showing the flow of all inputs (material, data and energy. Although no much focus is given on energy)
-
-6. Morphological chart
-
-7. Minimum 4 concepts
-
-***
-
 # Problem Definition
 Design an Automatic Paper Bag making machine which is User friendly, Compact & light weighted in nature. It should cost less than Rs.5000. Aesthetically good paper bags that should carry at least 100 g of weight.Staples should not be used. The machine should first sense the inserted paper,layer the papers fold and store the furnished bags.
 
