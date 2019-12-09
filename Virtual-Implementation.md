@@ -8,7 +8,7 @@ Subsystems
 2.	Glueing
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/glue.jpg)
 3.	Folding
-![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/pressing.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/pressing_mech.jpg)
 4.	Pressing
 ![](https://github.com/a-division-2019-20-odd/Repo-07/blob/master/folding.jpg)
 System Integrated
