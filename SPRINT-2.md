@@ -11,17 +11,29 @@
 |**Reason**|Easily available and cheap|
  
 ## Program:
-`void setup()
-{pinMode(46,OUTPUT);  //stepper pins
-  pinMode(47,OUTPUT);
-  pinMode(48,OUTPUT);
-  pinMode(49,OUTPUT);
-}
-void loop()
+`void setup()`
+
+
+`{`
+
+`pinMode(46,OUTPUT); ` //stepper pins
+  
+`pinMode(47,OUTPUT);`
+
+  `pinMode(48,OUTPUT);`
+
+  `pinMode(49,OUTPUT);`
+`}`
+
+```void loop()
+
 {
+
 for(int i=0;i<300;i++)
-  {
-  digitalWrite( s11,HIGH);   
+  
+{
+
+  digitalWrite( s11,HIGH); 
   digitalWrite( s12,LOW);
   digitalWrite( s13,LOW);
   digitalWrite( s14,LOW); 
@@ -41,7 +53,8 @@ for(int i=0;i<300;i++)
   digitalWrite( s13,LOW);
   digitalWrite( s14,HIGH); 
   delay(5);
- }
+ 
+}
 delay(5000);
 for(int i=0;i<300;i++)
   {
@@ -66,7 +79,11 @@ for(int i=0;i<300;i++)
   digitalWrite( s14,LOW); 
   delay(5);
  }
-}`
+}
+
+```
+
+
 
 ## WORKING:
 1.	This mechanism is based on applying glue on the paper along with synchronizing with the roller
