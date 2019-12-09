@@ -12,21 +12,27 @@
 ## Program
 
  `void setup() `
+
 `{`
- `pinMode(30,OUTPUT);  `
+
+ `pinMode(30,OUTPUT);`
  `pinMode(31,OUTPUT);`
  
 `pinMode(8,INPUT);     `
   `Serial.begin(9600);`
+
 `}`
  
 `void loop()`
+
 `{`
+
 `digitalWrite(m1,HIGH);`
   `digitalWrite(m2,HIGH);`
 
   `if(digitalRead(ir)!=1)`
-`{  delay(1000);`
+`{ 
+ delay(1000);`
   `digitalWrite(m1,HIGH);`
   `digitalWrite(m2,LOW);`
   `delay(500);`
@@ -36,6 +42,7 @@
   `digitalWrite(m1,HIGH); `
   `digitalWrite(m2,LOW);`
   `delay(1000)`
+
 `} `
 
 ## WORKING:
@@ -45,7 +52,7 @@
 
 ## Functionality test report:
 ### Report  
-The rollers were made using PVC pipes of dimensions according to the need. For increasing the thickness if the PVC pipes double tape were used. Rubber bands were used to maintain friction between the paper and the roller.
+The rollers were made using PVC pipes of dimensions according to the need. For increasing the thickness if the PVC pipes double tape was used. Rubber bands were used to maintain friction between the paper and the roller.
 
 ## COMPONENTS:
 1.	PVC pipe (Acts as the roller)
